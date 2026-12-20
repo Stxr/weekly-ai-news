@@ -1,0 +1,30 @@
+一分钟看完一周AI大事
+google发布GEMINI5.5pro
+在人类盲测竞技场击败GPT4O重夺地表
+最强
+meta发布视频分割模型SAM2
+能分离视频中的任意对象
+GITHUB推出github models
+可以免费测试各家大模型
+GPT4O语音模式开启小范围测试
+秋季全量上线
+视频对话暂无时间表
+苹果AI开启beta测试
+中欧被锁区
+库克称正在协商
+mid journey更新6.1版本
+生图真实度再上一个台阶
+stable diffusion的核心成员创立black forest
+发布了T0级生图模型flux
+同时预告了能匹敌SORA的视频模型
+google搜狗CIAIC游戏团队重返google canvas show go
+LEONARDO马斯克称
+未来将出现100亿人形机器人数量超过人类
+达成硅基文明里程碑
+英伟达使用apple vision pro手把手训练机器人
+Figure
+下周发布最先进的机器人
+Figure
+02NEURO发布家用人形机器人
+四安妮科学家研发出立体针织机器人
+可以织毛衣和家具

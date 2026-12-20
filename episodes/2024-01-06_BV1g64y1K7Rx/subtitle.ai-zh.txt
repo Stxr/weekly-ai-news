@@ -1,0 +1,29 @@
+OpenAI下周上线
+GP商店将展示分类和排行榜
+根据使用情况向创作者分成
+google正在开发Gemini ultra加持的BD高级版本
+对标GBT4
+支持创建自定义AI
+需要google one订阅
+微软官宣
+可pilot实体按键
+加入PC键盘
+替换右侧的control键
+UCLA发布dual pivot tuning
+能从渣像素照片中恢复清晰人像
+完美保留面部特征
+meta发布audio to photo real
+只需要音频就能生成高保真3D化身动态
+匹配面部表情
+身体和手部动作
+斯坦福开源机器人mobile loa火爆网络
+能模仿人类学习做饭洗碗遛狗做家务
+DeepMind发布auto RT
+使用大模型指挥20个机器人
+同时训练
+加快适应现实世界
+lg下周发布家用AI机器人
+目标是从家务中解放人类
+三星1月中旬将发布能在手机运行的galaxy AI
+苹果将在开发者大会发布AI加持的SIRI
+通过API能让SIRI执行更多任务

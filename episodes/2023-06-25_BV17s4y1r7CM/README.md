@@ -1,0 +1,14 @@
+# 第 015 期｜盘点一周AI大事(6月25日)｜黑镜AI分身打工成真
+
+- **发布日期**：2023-06-25（2023-06-25 22:57:41）
+- **视频时长**：2:12
+- **B 站链接**：https://www.bilibili.com/video/BV17s4y1r7CM/
+- **BV 号**：`BV17s4y1r7CM`
+- **所属合集**：《AI生产力》第 195 集
+
+## 字幕文件
+
+- 状态：**有字幕**（已下载 `ai-zh`，共 51 条）
+- 可用语言：`ai-zh`
+- SRT（带时间轴）：[subtitle.ai-zh.srt](./subtitle.ai-zh.srt)
+- TXT（纯文本）：[subtitle.ai-zh.txt](./subtitle.ai-zh.txt)

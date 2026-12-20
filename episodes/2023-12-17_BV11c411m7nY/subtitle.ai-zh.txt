@@ -1,0 +1,32 @@
+ChatGPT悄悄灰度上线
+GPT4.5turbo模型
+具备多模态理解能力和复杂推理能力
+API价格贵6~12倍
+OPENAI确认gt4存在代工现象
+网友进行对比测试
+发现拆GPT在12月份会缩短思考时间
+猜测CHEGPT通过数据了解到12月份是寒假
+人类会减少工作
+他就差把度假都写在回复里了
+OpenAI采购了更多GPU plus
+订阅已回复
+google上线Gemini pro API
+支持3万2000上下文和38种语言
+具备视觉能力
+免费版每分钟可使用60次请求
+付费定价与GPT3.5持平
+google发布最强AI生图
+Imagine2
+支持多种语言文本嵌入MAJOURNEY官网上线
+AI生图功能
+下周发布
+史诗升级V6版本
+stable AI发布
+Stable zero123
+上传图片生成高质量
+3D meta发布audio box
+能自定义人声和音效
+特斯拉发布更轻更快的人形机器人
+Optimugen2
+马斯克的grog只使用chat GPT训练大模型
+用GPT训练自由模型已成为业内公开的秘密

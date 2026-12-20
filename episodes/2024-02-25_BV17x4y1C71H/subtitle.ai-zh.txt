@@ -1,0 +1,26 @@
+GEMINI生图因过度政治正确被喷后下架
+google发布最强开源模型
+GEMMA实测效果被打脸
+多模态开源模型marge world model发布
+对标GEMINI1.5
+具备1000000token上下文
+微软公布WROPE
+能将大模型上下文扩展到2000000token开源模型
+FM70B官宣代码能力超越gt4
+stable diffusion3发布
+采用与SA相同的架构训练
+SVD2.0将对标sa eleven legs内测I生成音效
+配合SORA使用更香
+微软确认SORA将接入copilot
+3O上线V3版本
+能生成最长2分钟的完整歌曲
+VIJOURNEYV7将具备视频生成能力
+windows照片上线AI橡皮擦功能
+adobe推出acrobat AI助手
+能帮你阅读PDF文件
+GG推出大模型推理专用的芯片
+推理速度比英伟达GPU快100倍
+OpenAI即将关闭
+cheat GPT插件功能全面转向GP
+苹果爆料正在加速AI介质的研发
+与三星galaxy win竞争
