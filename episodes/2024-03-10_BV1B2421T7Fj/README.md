@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 047 期）](../2024-03-03_BV1BZ421a7tk/README.md) · [下一期（第 049 期） →](../2024-03-17_BV1aw4m1R7Eo/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=48) · [← 上一期（第 047 期）](../2024-03-03_BV1BZ421a7tk/README.md) · [下一期（第 049 期） →](../2024-03-17_BV1aw4m1R7Eo/README.md)
 
 # 第 048 期｜盘点一周AI大事(3月10日)｜Sora短期内(6个月)不会发布
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 034 期）](../2023-12-03_BV1bb4y1K7Vf/README.md) · [下一期（第 036 期） →](../2023-12-17_BV11c411m7nY/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=35) · [← 上一期（第 034 期）](../2023-12-03_BV1bb4y1K7Vf/README.md) · [下一期（第 036 期） →](../2023-12-17_BV11c411m7nY/README.md)
 
 # 第 035 期｜盘点一周AI大事(12月9日)｜年终上演AI大乱斗
 

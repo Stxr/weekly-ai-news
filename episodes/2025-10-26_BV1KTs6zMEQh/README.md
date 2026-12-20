@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 131 期）](../2025-10-19_BV13YsPzCE7w/README.md) · [下一期（第 133 期） →](../2025-11-02_BV1vByfBqEVR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=132) · [← 上一期（第 131 期）](../2025-10-19_BV13YsPzCE7w/README.md) · [下一期（第 133 期） →](../2025-11-02_BV1vByfBqEVR/README.md)
 
 # 第 132 期｜盘点一周AI大事(10月26日)｜OpenAI发布AI浏览器
 

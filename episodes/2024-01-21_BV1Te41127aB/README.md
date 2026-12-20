@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 040 期）](../2024-01-14_BV1w94y1M7nH/README.md) · [下一期（第 042 期） →](../2024-01-28_BV1ge411J71p/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=41) · [← 上一期（第 040 期）](../2024-01-14_BV1w94y1M7nH/README.md) · [下一期（第 042 期） →](../2024-01-28_BV1ge411J71p/README.md)
 
 # 第 041 期｜盘点一周AI大事(1月21日)｜Meta剑指开源AGI
 

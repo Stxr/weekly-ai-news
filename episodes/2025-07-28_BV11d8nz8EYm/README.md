@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 118 期）](../2025-07-20_BV19zghzWERm/README.md) · [下一期（第 120 期） →](../2025-08-03_BV118hGzuEKC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=119) · [← 上一期（第 118 期）](../2025-07-20_BV19zghzWERm/README.md) · [下一期（第 120 期） →](../2025-08-03_BV118hGzuEKC/README.md)
 
 # 第 119 期｜盘点一周AI大事(7月28日)｜Sora 2王者归来？GPT5 8月初发布
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 023 期）](../2023-08-20_BV1F14y117wo/README.md) · [下一期（第 025 期） →](../2023-10-01_BV1vH4y1Z7b4/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=24) · [← 上一期（第 023 期）](../2023-08-20_BV1F14y117wo/README.md) · [下一期（第 025 期） →](../2023-10-01_BV1vH4y1Z7b4/README.md)
 
 # 第 024 期｜盘点一周AI大事(9月24日)｜Gemini与GPT5决战多模态大模型
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 095 期）](../2025-02-09_BV1Y9NDeqEsS/README.md) · [下一期（第 097 期） →](../2025-02-23_BV1WhASe2E6m/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=96) · [← 上一期（第 095 期）](../2025-02-09_BV1Y9NDeqEsS/README.md) · [下一期（第 097 期） →](../2025-02-23_BV1WhASe2E6m/README.md)
 
 # 第 096 期｜盘点一周AI大事(2月9日)｜马斯克官宣最强推理模型Grok3
 

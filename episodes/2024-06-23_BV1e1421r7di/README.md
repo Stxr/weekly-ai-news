@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 062 期）](../2024-06-17_BV1YT421a78s/README.md) · [下一期（第 064 期） →](../2024-06-30_BV1Nf421Q7Qt/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=63) · [← 上一期（第 062 期）](../2024-06-17_BV1YT421a78s/README.md) · [下一期（第 064 期） →](../2024-06-30_BV1Nf421Q7Qt/README.md)
 
 # 第 063 期｜盘点一周AI大事(6月23日)｜AI充气女友上线
 

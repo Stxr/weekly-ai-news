@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 170 期）](../2026-07-19_BV1uRK66JEoG/README.md) · [下一期（第 172 期） →](../2026-08-02_BV1ei3d6LEBa/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=171) · [← 上一期（第 170 期）](../2026-07-19_BV1uRK66JEoG/README.md) · [下一期（第 172 期） →](../2026-08-02_BV1ei3d6LEBa/README.md)
 
 # 第 171 期｜盘点一周AI大事(7月26日)｜Codex变身贾维斯
 

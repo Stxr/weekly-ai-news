@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 092 期）](../2025-01-19_BV1kXwkesEZD/README.md) · [下一期（第 094 期） →](../2025-02-02_BV1v9FyeyErF/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=93) · [← 上一期（第 092 期）](../2025-01-19_BV1kXwkesEZD/README.md) · [下一期（第 094 期） →](../2025-02-02_BV1v9FyeyErF/README.md)
 
 # 第 093 期｜盘点一周AI大事(1月26日)｜川普打响AI军备竞赛
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 086 期）](../2024-12-08_BV1VdqpYsEhb/README.md) · [下一期（第 088 期） →](../2024-12-22_BV15QCNYdEa5/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=87) · [← 上一期（第 086 期）](../2024-12-08_BV1VdqpYsEhb/README.md) · [下一期（第 088 期） →](../2024-12-22_BV15QCNYdEa5/README.md)
 
 # 第 087 期｜盘点一周AI大事(12月15日)｜将知识写入大脑
 

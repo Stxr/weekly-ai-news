@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 178 期）](../2026-09-13_BV17MYi6JEbx/README.md) · [下一期（第 180 期） →](../2026-09-27_BV1HPaa6kETJ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=179) · [← 上一期（第 178 期）](../2026-09-13_BV17MYi6JEbx/README.md) · [下一期（第 180 期） →](../2026-09-27_BV1HPaa6kETJ/README.md)
 
 # 第 179 期｜盘点一周AI大事(9月20日)｜Gemini 4 Pro逆袭最强
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 159 期）](../2026-05-04_BV119RFBmEeS/README.md) · [下一期（第 161 期） →](../2026-05-17_BV1PSLH6VE3A/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=160) · [← 上一期（第 159 期）](../2026-05-04_BV119RFBmEeS/README.md) · [下一期（第 161 期） →](../2026-05-17_BV1PSLH6VE3A/README.md)
 
 # 第 160 期｜盘点一周AI大事(5月10日)｜Claude内心戏太足
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 172 期）](../2026-08-02_BV1ei3d6LEBa/README.md) · [下一期（第 174 期） →](../2026-08-16_BV1hAbd6SEnf/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=173) · [← 上一期（第 172 期）](../2026-08-02_BV1ei3d6LEBa/README.md) · [下一期（第 174 期） →](../2026-08-16_BV1hAbd6SEnf/README.md)
 
 # 第 173 期｜盘点一周AI大事(8月9日)｜AI矩阵模拟83亿人类
 

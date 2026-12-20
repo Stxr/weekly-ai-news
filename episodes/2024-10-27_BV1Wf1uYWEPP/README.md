@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 079 期）](../2024-10-20_BV1BPyeY5Ehj/README.md) · [下一期（第 081 期） →](../2024-11-03_BV1QKSSYdEQR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=80) · [← 上一期（第 079 期）](../2024-10-20_BV1BPyeY5Ehj/README.md) · [下一期（第 081 期） →](../2024-11-03_BV1QKSSYdEQR/README.md)
 
 # 第 080 期｜盘点一周AI大事(10月27日)｜GPT5 12月发布，仿生机器人问世
 

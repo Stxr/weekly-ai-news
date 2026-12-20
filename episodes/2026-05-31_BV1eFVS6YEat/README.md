@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 162 期）](../2026-05-24_BV1RHGH6DEPy/README.md) · [下一期（第 164 期） →](../2026-06-07_BV1AgEh6kEad/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=163) · [← 上一期（第 162 期）](../2026-05-24_BV1RHGH6DEPy/README.md) · [下一期（第 164 期） →](../2026-06-07_BV1AgEh6kEad/README.md)
 
 # 第 163 期｜盘点一周AI大事(5月31日)｜Claude重夺最强
 

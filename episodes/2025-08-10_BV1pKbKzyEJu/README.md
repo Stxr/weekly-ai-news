@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 120 期）](../2025-08-03_BV118hGzuEKC/README.md) · [下一期（第 122 期） →](../2025-08-17_BV1mwY2zVEVD/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=121) · [← 上一期（第 120 期）](../2025-08-03_BV118hGzuEKC/README.md) · [下一期（第 122 期） →](../2025-08-17_BV1mwY2zVEVD/README.md)
 
 # 第 121 期｜盘点一周AI大事(8月10日)｜AI暑期档诸神混战
 

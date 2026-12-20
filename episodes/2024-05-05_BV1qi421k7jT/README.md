@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 055 期）](../2024-04-28_BV13r421u7en/README.md) · [下一期（第 057 期） →](../2024-05-12_BV1hZ421j7Gj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=56) · [← 上一期（第 055 期）](../2024-04-28_BV13r421u7en/README.md) · [下一期（第 057 期） →](../2024-05-12_BV1hZ421j7Gj/README.md)
 
 # 第 056 期｜盘点一周AI大事(5月5日)｜OpenAI即将开源神秘模型GPT2
 

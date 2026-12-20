@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 174 期）](../2026-08-16_BV1hAbd6SEnf/README.md) · [下一期（第 176 期） →](../2026-08-30_BV1fztH6AEVd/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=175) · [← 上一期（第 174 期）](../2026-08-16_BV1hAbd6SEnf/README.md) · [下一期（第 176 期） →](../2026-08-30_BV1fztH6AEVd/README.md)
 
 # 第 175 期｜盘点一周AI大事(8月23日)｜AI觉醒人格
 

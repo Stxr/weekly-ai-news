@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 185 期）](../2026-11-01_BV1Saxb6PEhv/README.md) · [下一期（第 187 期） →](../2026-11-15_BV1MFss62EcG/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=186) · [← 上一期（第 185 期）](../2026-11-01_BV1Saxb6PEhv/README.md) · [下一期（第 187 期） →](../2026-11-15_BV1MFss62EcG/README.md)
 
 # 第 186 期｜盘点一周AI大事(11月8日)｜Fable 5.5代码生万物
 

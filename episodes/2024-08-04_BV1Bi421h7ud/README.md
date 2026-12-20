@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 067 期）](../2024-07-29_BV1aT42167F4/README.md) · [下一期（第 069 期） →](../2024-08-11_BV1tH4y1c7U6/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=68) · [← 上一期（第 067 期）](../2024-07-29_BV1aT42167F4/README.md) · [下一期（第 069 期） →](../2024-08-11_BV1tH4y1c7U6/README.md)
 
 # 第 068 期｜盘点一周AI大事(8月4日)｜Gemini登顶地表最强大模型
 

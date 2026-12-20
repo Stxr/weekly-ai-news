@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 035 期）](../2023-12-09_BV1j64y1L7mX/README.md) · [下一期（第 037 期） →](../2023-12-24_BV1Ri4y187cG/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=36) · [← 上一期（第 035 期）](../2023-12-09_BV1j64y1L7mX/README.md) · [下一期（第 037 期） →](../2023-12-24_BV1Ri4y187cG/README.md)
 
 # 第 036 期｜盘点一周AI大事(12月17日)｜OpenAI灰度上线GPT4.5
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 038 期）](../2023-12-30_BV13p4y1R7qc/README.md) · [下一期（第 040 期） →](../2024-01-14_BV1w94y1M7nH/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=39) · [← 上一期（第 038 期）](../2023-12-30_BV13p4y1R7qc/README.md) · [下一期（第 040 期） →](../2024-01-14_BV1w94y1M7nH/README.md)
 
 # 第 039 期｜盘点一周AI大事(1月6日)｜AI机器人开卷2024
 

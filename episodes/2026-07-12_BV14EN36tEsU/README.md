@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 168 期）](../2026-07-05_BV1WPT16XEjD/README.md) · [下一期（第 170 期） →](../2026-07-19_BV1uRK66JEoG/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=169) · [← 上一期（第 168 期）](../2026-07-05_BV1WPT16XEjD/README.md) · [下一期（第 170 期） →](../2026-07-19_BV1uRK66JEoG/README.md)
 
 # 第 169 期｜盘点一周AI大事(7月12日)｜GPT5.6登顶，Codex剪片子
 

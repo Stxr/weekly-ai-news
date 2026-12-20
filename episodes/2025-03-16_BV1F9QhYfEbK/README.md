@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 099 期）](../2025-03-09_BV1gHRaYnEGa/README.md) · [下一期（第 101 期） →](../2025-03-23_BV1jdoqYJELE/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=100) · [← 上一期（第 099 期）](../2025-03-09_BV1gHRaYnEGa/README.md) · [下一期（第 101 期） →](../2025-03-23_BV1jdoqYJELE/README.md)
 
 # 第 100 期｜盘点一周AI大事(3月16日)｜Google连发四个王炸
 

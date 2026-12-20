@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 163 期）](../2026-05-31_BV1eFVS6YEat/README.md) · [下一期（第 165 期） →](../2026-06-14_BV1HXJA6AEQX/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=164) · [← 上一期（第 163 期）](../2026-05-31_BV1eFVS6YEat/README.md) · [下一期（第 165 期） →](../2026-06-14_BV1HXJA6AEQX/README.md)
 
 # 第 164 期｜盘点一周AI大事(6月7日)｜GPT5.6内测
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 076 期）](../2024-09-29_BV1nGx1eXED8/README.md) · [下一期（第 078 期） →](../2024-10-13_BV1CP2rY5EWn/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=77) · [← 上一期（第 076 期）](../2024-09-29_BV1nGx1eXED8/README.md) · [下一期（第 078 期） →](../2024-10-13_BV1CP2rY5EWn/README.md)
 
 # 第 077 期｜盘点一周AI大事(10月7日)｜载入史册的一周
 

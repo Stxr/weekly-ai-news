@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 056 期）](../2024-05-05_BV1qi421k7jT/README.md) · [下一期（第 058 期） →](../2024-05-19_BV1JM4m1k7Yc/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=57) · [← 上一期（第 056 期）](../2024-05-05_BV1qi421k7jT/README.md) · [下一期（第 058 期） →](../2024-05-19_BV1JM4m1k7Yc/README.md)
 
 # 第 057 期｜盘点一周AI大事(5月5日)｜OpenAI将上线免费GPT4
 

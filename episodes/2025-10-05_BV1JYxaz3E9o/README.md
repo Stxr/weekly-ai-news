@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 128 期）](../2025-09-28_BV1HjnfzuEUQ/README.md) · [下一期（第 130 期） →](../2025-10-12_BV1qb43zjEXa/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=129) · [← 上一期（第 128 期）](../2025-09-28_BV1HjnfzuEUQ/README.md) · [下一期（第 130 期） →](../2025-10-12_BV1qb43zjEXa/README.md)
 
 # 第 129 期｜盘点一周AI大事(10月5日)｜Sora 2、Claude 4.5、Gemini 3.0
 

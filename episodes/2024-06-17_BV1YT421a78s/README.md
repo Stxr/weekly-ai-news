@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 061 期）](../2024-06-10_BV1wn4y1X7fw/README.md) · [下一期（第 063 期） →](../2024-06-23_BV1e1421r7di/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=62) · [← 上一期（第 061 期）](../2024-06-10_BV1wn4y1X7fw/README.md) · [下一期（第 063 期） →](../2024-06-23_BV1e1421r7di/README.md)
 
 # 第 062 期｜盘点一周AI大事(6月17日)｜全球AI小姐选美大赛决赛
 

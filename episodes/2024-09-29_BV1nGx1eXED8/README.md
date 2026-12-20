@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 075 期）](../2024-09-22_BV18pskesEc1/README.md) · [下一期（第 077 期） →](../2024-10-07_BV1tv12YvE1H/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=76) · [← 上一期（第 075 期）](../2024-09-22_BV18pskesEc1/README.md) · [下一期（第 077 期） →](../2024-10-07_BV1tv12YvE1H/README.md)
 
 # 第 076 期｜盘点一周AI大事(9月29日)｜GPT4o会骂人也会调情
 

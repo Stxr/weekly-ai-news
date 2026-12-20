@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 156 期）](../2026-04-12_BV1ieDXBqEeK/README.md) · [下一期（第 158 期） →](../2026-04-27_BV1YooeBhEfj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=157) · [← 上一期（第 156 期）](../2026-04-12_BV1ieDXBqEeK/README.md) · [下一期（第 158 期） →](../2026-04-27_BV1YooeBhEfj/README.md)
 
 # 第 157 期｜盘点一周AI大事(4月19日)｜Claude终结设计
 

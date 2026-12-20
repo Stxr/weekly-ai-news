@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 049 期）](../2024-03-17_BV1aw4m1R7Eo/README.md) · [下一期（第 051 期） →](../2024-03-31_BV1eZ421q7hC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=50) · [← 上一期（第 049 期）](../2024-03-17_BV1aw4m1R7Eo/README.md) · [下一期（第 051 期） →](../2024-03-31_BV1eZ421q7hC/README.md)
 
 # 第 050 期｜盘点一周AI大事(3月24日)｜奥特曼爆料GPT5和Q*
 

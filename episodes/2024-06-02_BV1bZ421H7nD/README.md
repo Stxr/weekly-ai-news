@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 059 期）](../2024-05-26_BV1Br421L7iw/README.md) · [下一期（第 061 期） →](../2024-06-10_BV1wn4y1X7fw/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=60) · [← 上一期（第 059 期）](../2024-05-26_BV1Br421L7iw/README.md) · [下一期（第 061 期） →](../2024-06-10_BV1wn4y1X7fw/README.md)
 
 # 第 060 期｜盘点一周AI大事(6月2日)｜4o免费用，GPT5即将发布
 

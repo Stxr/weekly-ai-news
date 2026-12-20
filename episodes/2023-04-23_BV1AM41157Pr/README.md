@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 005 期）](../2023-04-16_BV18h4y1W78U/README.md) · [下一期（第 007 期） →](../2023-04-29_BV1ho4y1w7BJ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=6) · [← 上一期（第 005 期）](../2023-04-16_BV18h4y1W78U/README.md) · [下一期（第 007 期） →](../2023-04-29_BV1ho4y1w7BJ/README.md)
 
 # 第 006 期｜盘点本周AI大事(4月23日)｜AI巨头核战争一触即发
 

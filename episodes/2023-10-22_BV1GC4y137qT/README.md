@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 027 期）](../2023-10-15_BV1Hu411T715/README.md) · [下一期（第 029 期） →](../2023-10-29_BV1dQ4y1H7KH/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=28) · [← 上一期（第 027 期）](../2023-10-15_BV1Hu411T715/README.md) · [下一期（第 029 期） →](../2023-10-29_BV1dQ4y1H7KH/README.md)
 
 # 第 028 期｜盘点一周AI大事(10月22日)｜GPT4比GPT3.5速度更快
 

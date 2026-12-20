@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 083 期）](../2024-11-17_BV1DsU7Y8Ecq/README.md) · [下一期（第 085 期） →](../2024-12-01_BV1nCzZYTEPC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=84) · [← 上一期（第 083 期）](../2024-11-17_BV1DsU7Y8Ecq/README.md) · [下一期（第 085 期） →](../2024-12-01_BV1nCzZYTEPC/README.md)
 
 # 第 084 期｜盘点一周AI大事(11月24日)｜最强大模型两次易主
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 177 期）](../2026-09-06_BV13PbW6fEAX/README.md) · [下一期（第 179 期） →](../2026-09-20_BV1jxez6tE3B/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=178) · [← 上一期（第 177 期）](../2026-09-06_BV13PbW6fEAX/README.md) · [下一期（第 179 期） →](../2026-09-20_BV1jxez6tE3B/README.md)
 
 # 第 178 期｜盘点一周AI大事(9月13日)｜刚实现AGI就踩刹车
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 169 期）](../2026-07-12_BV14EN36tEsU/README.md) · [下一期（第 171 期） →](../2026-07-26_BV1b5g96fETu/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=170) · [← 上一期（第 169 期）](../2026-07-12_BV14EN36tEsU/README.md) · [下一期（第 171 期） →](../2026-07-26_BV1b5g96fETu/README.md)
 
 # 第 170 期｜盘点一周AI大事(7月19日)｜Kimi K3击败GPT5.6
 

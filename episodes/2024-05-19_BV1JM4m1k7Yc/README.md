@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 057 期）](../2024-05-12_BV1hZ421j7Gj/README.md) · [下一期（第 059 期） →](../2024-05-26_BV1Br421L7iw/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=58) · [← 上一期（第 057 期）](../2024-05-12_BV1hZ421j7Gj/README.md) · [下一期（第 059 期） →](../2024-05-26_BV1Br421L7iw/README.md)
 
 # 第 058 期｜盘点一周AI大事(5月19日)｜载入史册的一周
 

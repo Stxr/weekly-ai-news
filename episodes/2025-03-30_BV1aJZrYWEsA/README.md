@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 101 期）](../2025-03-23_BV1jdoqYJELE/README.md) · [下一期（第 103 期） →](../2025-04-06_BV1h9RzYrENm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=102) · [← 上一期（第 101 期）](../2025-03-23_BV1jdoqYJELE/README.md) · [下一期（第 103 期） →](../2025-04-06_BV1h9RzYrENm/README.md)
 
 # 第 102 期｜盘点一周AI大事(3月30日)｜OpenAI狙击谷歌和DeepSeek
 

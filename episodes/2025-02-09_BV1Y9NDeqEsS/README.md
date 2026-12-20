@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 094 期）](../2025-02-02_BV1v9FyeyErF/README.md) · [下一期（第 096 期） →](../2025-02-16_BV1UfAVeDEMg/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=95) · [← 上一期（第 094 期）](../2025-02-02_BV1v9FyeyErF/README.md) · [下一期（第 096 期） →](../2025-02-16_BV1UfAVeDEMg/README.md)
 
 # 第 095 期｜盘点一周AI大事(2月9日)｜GPT5智商碾压人类，量子AI来了！
 

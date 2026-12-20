@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 081 期）](../2024-11-03_BV1QKSSYdEQR/README.md) · [下一期（第 083 期） →](../2024-11-17_BV1DsU7Y8Ecq/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=82) · [← 上一期（第 081 期）](../2024-11-03_BV1QKSSYdEQR/README.md) · [下一期（第 083 期） →](../2024-11-17_BV1DsU7Y8Ecq/README.md)
 
 # 第 082 期｜盘点一周AI大事(11月10日)｜川普废除AI监管，加强AI军事
 

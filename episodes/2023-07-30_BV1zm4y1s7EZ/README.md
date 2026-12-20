@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 019 期）](../2023-07-23_BV1pX4y1n7s7/README.md) · [下一期（第 021 期） →](../2023-08-06_BV1Jh4y1F7c9/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=20) · [← 上一期（第 019 期）](../2023-07-23_BV1pX4y1n7s7/README.md) · [下一期（第 021 期） →](../2023-08-06_BV1Jh4y1F7c9/README.md)
 
 # 第 020 期｜盘点一周AI大事(7月30日)｜ AI、外星人，智能并非人类专属
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 008 期）](../2023-05-07_BV1js4y197F2/README.md) · [下一期（第 010 期） →](../2023-05-21_BV1hk4y1s7eH/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=9) · [← 上一期（第 008 期）](../2023-05-07_BV1js4y197F2/README.md) · [下一期（第 010 期） →](../2023-05-21_BV1hk4y1s7eH/README.md)
 
 # 第 009 期｜盘点一周AI大事(5月15日)｜AI的原子弹时刻
 

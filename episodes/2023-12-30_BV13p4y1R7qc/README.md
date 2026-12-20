@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 037 期）](../2023-12-24_BV1Ri4y187cG/README.md) · [下一期（第 039 期） →](../2024-01-06_BV1g64y1K7Rx/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=38) · [← 上一期（第 037 期）](../2023-12-24_BV1Ri4y187cG/README.md) · [下一期（第 039 期） →](../2024-01-06_BV1g64y1K7Rx/README.md)
 
 # 第 038 期｜盘点一周AI大事(12月30日)｜AI接管人类餐厅和实验室
 

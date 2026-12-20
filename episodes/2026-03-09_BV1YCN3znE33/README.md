@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 150 期）](../2026-03-01_BV16iPuzsE2L/README.md) · [下一期（第 152 期） →](../2026-03-15_BV1KQw3zNE8g/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=151) · [← 上一期（第 150 期）](../2026-03-01_BV16iPuzsE2L/README.md) · [下一期（第 152 期） →](../2026-03-15_BV1KQw3zNE8g/README.md)
 
 # 第 151 期｜盘点一周AI大事(3月8日)｜龙虾开公司30天狂赚8万刀
 

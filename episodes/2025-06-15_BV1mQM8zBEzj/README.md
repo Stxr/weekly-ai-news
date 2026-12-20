@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 112 期）](../2025-06-08_BV1mST9zPEFE/README.md) · [下一期（第 114 期） →](../2025-06-22_BV1FFKWzAEwS/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=113) · [← 上一期（第 112 期）](../2025-06-08_BV1mST9zPEFE/README.md) · [下一期（第 114 期） →](../2025-06-22_BV1FFKWzAEwS/README.md)
 
 # 第 113 期｜盘点一周AI大事(6月15日)｜AI主播失控变猫娘，疯狂喵喵叫
 

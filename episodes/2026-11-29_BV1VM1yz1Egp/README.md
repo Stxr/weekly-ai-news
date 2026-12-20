@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 188 期）](../2026-11-22_BV1HSy5z3E3r/README.md) · [下一期（第 190 期） →](../2026-12-06_BV1SBCgzuEJD/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=189) · [← 上一期（第 188 期）](../2026-11-22_BV1HSy5z3E3r/README.md) · [下一期（第 190 期） →](../2026-12-06_BV1SBCgzuEJD/README.md)
 
 # 第 189 期｜盘点一周AI大事(11月29日)｜AI攻克万有理论
 

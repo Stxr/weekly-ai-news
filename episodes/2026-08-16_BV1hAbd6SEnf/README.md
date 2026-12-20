@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 173 期）](../2026-08-09_BV1rYuS6KER6/README.md) · [下一期（第 175 期） →](../2026-08-23_BV1z38h6cEPd/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=174) · [← 上一期（第 173 期）](../2026-08-09_BV1rYuS6KER6/README.md) · [下一期（第 175 期） →](../2026-08-23_BV1z38h6cEPd/README.md)
 
 # 第 174 期｜盘点一周AI大事(8月16日)｜Claude 6自我进化
 

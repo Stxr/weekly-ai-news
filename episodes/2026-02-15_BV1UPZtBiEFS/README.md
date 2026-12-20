@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 147 期）](../2026-02-08_BV16ZcczxEnR/README.md) · [下一期（第 149 期） →](../2026-02-22_BV1xYfABeEYD/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=148) · [← 上一期（第 147 期）](../2026-02-08_BV16ZcczxEnR/README.md) · [下一期（第 149 期） →](../2026-02-22_BV1xYfABeEYD/README.md)
 
 # 第 148 期｜盘点一周AI大事(2月15日)｜王炸视频模型
 

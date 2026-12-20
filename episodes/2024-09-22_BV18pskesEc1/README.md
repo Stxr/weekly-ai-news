@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 074 期）](../2024-09-15_BV1Lz4UeREeZ/README.md) · [下一期（第 076 期） →](../2024-09-29_BV1nGx1eXED8/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=75) · [← 上一期（第 074 期）](../2024-09-15_BV1Lz4UeREeZ/README.md) · [下一期（第 076 期） →](../2024-09-29_BV1nGx1eXED8/README.md)
 
 # 第 075 期｜盘点一周AI大事(9月22日)｜AI智商首次超越人类
 

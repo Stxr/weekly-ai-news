@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 189 期）](../2026-11-29_BV1VM1yz1Egp/README.md) · [下一期（第 191 期） →](../2026-12-13_BV1K4C1zeEZu/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=190) · [← 上一期（第 189 期）](../2026-11-29_BV1VM1yz1Egp/README.md) · [下一期（第 191 期） →](../2026-12-13_BV1K4C1zeEZu/README.md)
 
 # 第 190 期｜盘点一周AI大事(12月6日)｜年度最强大模型
 

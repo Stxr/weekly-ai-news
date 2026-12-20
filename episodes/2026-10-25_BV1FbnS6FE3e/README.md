@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 183 期）](../2026-10-18_BV17Tn564EQR/README.md) · [下一期（第 185 期） →](../2026-11-01_BV1Saxb6PEhv/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=184) · [← 上一期（第 183 期）](../2026-10-18_BV17Tn564EQR/README.md) · [下一期（第 185 期） →](../2026-11-01_BV1Saxb6PEhv/README.md)
 
 # 第 184 期｜盘点一周AI大事(10月25日)｜12G显存跑满血DeepSeek
 

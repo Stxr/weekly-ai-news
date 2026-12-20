@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 042 期）](../2024-01-28_BV1ge411J71p/README.md) · [下一期（第 044 期） →](../2024-02-11_BV1Qj421X7zt/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=43) · [← 上一期（第 042 期）](../2024-01-28_BV1ge411J71p/README.md) · [下一期（第 044 期） →](../2024-02-11_BV1Qj421X7zt/README.md)
 
 # 第 043 期｜盘点一周AI大事(2月3日)｜GPT4帮程序员找到灵魂伴侣
 

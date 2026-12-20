@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 093 期）](../2025-01-26_BV12LfzYGEn6/README.md) · [下一期（第 095 期） →](../2025-02-09_BV1Y9NDeqEsS/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=94) · [← 上一期（第 093 期）](../2025-01-26_BV12LfzYGEn6/README.md) · [下一期（第 095 期） →](../2025-02-09_BV1Y9NDeqEsS/README.md)
 
 # 第 094 期｜盘点一周AI大事(2月2日)｜开源AI加速末日时钟
 

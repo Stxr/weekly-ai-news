@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 036 期）](../2023-12-17_BV11c411m7nY/README.md) · [下一期（第 038 期） →](../2023-12-30_BV13p4y1R7qc/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=37) · [← 上一期（第 036 期）](../2023-12-17_BV11c411m7nY/README.md) · [下一期（第 038 期） →](../2023-12-30_BV13p4y1R7qc/README.md)
 
 # 第 037 期｜离大谱！人生预测AI上线｜盘点一周AI大事(12月24日)
 

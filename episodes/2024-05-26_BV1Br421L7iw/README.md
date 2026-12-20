@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 058 期）](../2024-05-19_BV1JM4m1k7Yc/README.md) · [下一期（第 060 期） →](../2024-06-02_BV1bZ421H7nD/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=59) · [← 上一期（第 058 期）](../2024-05-19_BV1JM4m1k7Yc/README.md) · [下一期（第 060 期） →](../2024-06-02_BV1bZ421H7nD/README.md)
 
 # 第 059 期｜盘点一周AI大事(5月26日)｜马斯克称AI能让人类躺平
 

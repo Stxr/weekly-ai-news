@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 139 期）](../2025-12-14_BV17pmzBoENM/README.md) · [下一期（第 141 期） →](../2025-12-28_BV1M2vkBREU8/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=140) · [← 上一期（第 139 期）](../2025-12-14_BV17pmzBoENM/README.md) · [下一期（第 141 期） →](../2025-12-28_BV1M2vkBREU8/README.md)
 
 # 第 140 期｜盘点一周AI大事(12月21日)｜Google手撕OpenAI
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 187 期）](../2026-11-15_BV1MFss62EcG/README.md) · [下一期（第 189 期） →](../2026-11-29_BV1VM1yz1Egp/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=188) · [← 上一期（第 187 期）](../2026-11-15_BV1MFss62EcG/README.md) · [下一期（第 189 期） →](../2026-11-29_BV1VM1yz1Egp/README.md)
 
 # 第 188 期｜盘点一周AI大事(11月22日)｜AI攻克黎曼猜想
 

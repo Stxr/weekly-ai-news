@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 009 期）](../2023-05-15_BV1cV4y1k72Z/README.md) · [下一期（第 011 期） →](../2023-05-28_BV1sm4y1b79x/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=10) · [← 上一期（第 009 期）](../2023-05-15_BV1cV4y1k72Z/README.md) · [下一期（第 011 期） →](../2023-05-28_BV1sm4y1b79x/README.md)
 
 # 第 010 期｜盘点一周AI大事(5月21日)｜AI机器人新一轮竞赛
 

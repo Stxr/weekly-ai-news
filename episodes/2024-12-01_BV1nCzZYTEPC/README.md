@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 084 期）](../2024-11-24_BV1ZcB4YrEDj/README.md) · [下一期（第 086 期） →](../2024-12-08_BV1VdqpYsEhb/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=85) · [← 上一期（第 084 期）](../2024-11-24_BV1ZcB4YrEDj/README.md) · [下一期（第 086 期） →](../2024-12-08_BV1VdqpYsEhb/README.md)
 
 # 第 085 期｜盘点一周AI大事(12月1日)｜用意念控制机器人
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 153 期）](../2026-03-22_BV1rSA3zbEE2/README.md) · [下一期（第 155 期） →](../2026-04-05_BV1TBSSB5EdX/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=154) · [← 上一期（第 153 期）](../2026-03-22_BV1rSA3zbEE2/README.md) · [下一期（第 155 期） →](../2026-04-05_BV1TBSSB5EdX/README.md)
 
 # 第 154 期｜盘点一周AI大事(3月29日)｜GPT 6 决战 Claude 5.0
 

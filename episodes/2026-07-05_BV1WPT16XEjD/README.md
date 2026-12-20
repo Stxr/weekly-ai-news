@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 167 期）](../2026-06-28_BV1KeTu64EQg/README.md) · [下一期（第 169 期） →](../2026-07-12_BV14EN36tEsU/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=168) · [← 上一期（第 167 期）](../2026-06-28_BV1KeTu64EQg/README.md) · [下一期（第 169 期） →](../2026-07-12_BV14EN36tEsU/README.md)
 
 # 第 168 期｜盘点一周AI大事(7月5日)｜Fable 5回归
 

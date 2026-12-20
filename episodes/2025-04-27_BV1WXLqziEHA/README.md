@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 105 期）](../2025-04-21_BV1Gn51zqEbz/README.md) · [下一期（第 107 期） →](../2025-05-04_BV1hZVAz7Eom/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=106) · [← 上一期（第 105 期）](../2025-04-21_BV1Gn51zqEbz/README.md) · [下一期（第 107 期） →](../2025-05-04_BV1hZVAz7Eom/README.md)
 
 # 第 106 期｜盘点一周AI大事(4月27日)｜OpenAI 6月发布最强开源模型
 

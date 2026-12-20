@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 045 期）](../2024-02-19_BV16W421N7uC/README.md) · [下一期（第 047 期） →](../2024-03-03_BV1BZ421a7tk/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=46) · [← 上一期（第 045 期）](../2024-02-19_BV16W421N7uC/README.md) · [下一期（第 047 期） →](../2024-03-03_BV1BZ421a7tk/README.md)
 
 # 第 046 期｜盘点一周AI大事(2月25日)｜AI因政治太正确被喷到下架
 

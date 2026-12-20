@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 151 期）](../2026-03-09_BV1YCN3znE33/README.md) · [下一期（第 153 期） →](../2026-03-22_BV1rSA3zbEE2/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=152) · [← 上一期（第 151 期）](../2026-03-09_BV1YCN3znE33/README.md) · [下一期（第 153 期） →](../2026-03-22_BV1rSA3zbEE2/README.md)
 
 # 第 152 期｜盘点一周AI大事(3月15日)｜百虾大战正式开打
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 072 期）](../2024-09-01_BV1F2421f7RP/README.md) · [下一期（第 074 期） →](../2024-09-15_BV1Lz4UeREeZ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=73) · [← 上一期（第 072 期）](../2024-09-01_BV1F2421f7RP/README.md) · [下一期（第 074 期） →](../2024-09-15_BV1Lz4UeREeZ/README.md)
 
 # 第 073 期｜盘点一周AI大事(9月8日)｜GPT5订阅价格离大谱！
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 116 期）](../2025-07-06_BV1EQ3BzHEE5/README.md) · [下一期（第 118 期） →](../2025-07-20_BV19zghzWERm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=117) · [← 上一期（第 116 期）](../2025-07-06_BV1EQ3BzHEE5/README.md) · [下一期（第 118 期） →](../2025-07-20_BV19zghzWERm/README.md)
 
 # 第 117 期｜盘点一周AI大事(7月13日)｜马斯克发布最强大模型
 

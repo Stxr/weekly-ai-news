@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 144 期）](../2026-01-18_BV1Uqk4BcE3F/README.md) · [下一期（第 146 期） →](../2026-02-01_BV1CY6bB9EXC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=145) · [← 上一期（第 144 期）](../2026-01-18_BV1Uqk4BcE3F/README.md) · [下一期（第 146 期） →](../2026-02-01_BV1CY6bB9EXC/README.md)
 
 # 第 145 期｜盘点一周AI大事(1月18日)｜Agent史诗进化，24小时给你打工
 

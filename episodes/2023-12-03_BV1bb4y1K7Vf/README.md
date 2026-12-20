@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 033 期）](../2023-11-26_BV1qb4y1T7Bm/README.md) · [下一期（第 035 期） →](../2023-12-09_BV1j64y1L7mX/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=34) · [← 上一期（第 033 期）](../2023-11-26_BV1qb4y1T7Bm/README.md) · [下一期（第 035 期） →](../2023-12-09_BV1j64y1L7mX/README.md)
 
 # 第 034 期｜盘点一周AI大事(12月3日)｜AI毁灭人类概率引发热议
 

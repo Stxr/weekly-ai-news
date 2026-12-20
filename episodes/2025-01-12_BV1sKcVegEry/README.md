@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 090 期）](../2025-01-05_BV1bDrTY7EC6/README.md) · [下一期（第 092 期） →](../2025-01-19_BV1kXwkesEZD/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=91) · [← 上一期（第 090 期）](../2025-01-05_BV1bDrTY7EC6/README.md) · [下一期（第 092 期） →](../2025-01-19_BV1kXwkesEZD/README.md)
 
 # 第 091 期｜盘点一周AI大事(1月12日)｜机器人女友上岗
 

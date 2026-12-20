@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 022 期）](../2023-08-13_BV1rm4y1p7xS/README.md) · [下一期（第 024 期） →](../2023-09-24_BV1mp4y1w7WK/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=23) · [← 上一期（第 022 期）](../2023-08-13_BV1rm4y1p7xS/README.md) · [下一期（第 024 期） →](../2023-09-24_BV1mp4y1w7WK/README.md)
 
 # 第 023 期｜盘点一周AI大事(8月20日)｜老板制造AI恐惧来降薪
 

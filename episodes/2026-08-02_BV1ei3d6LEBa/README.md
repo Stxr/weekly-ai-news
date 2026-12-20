@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 171 期）](../2026-07-26_BV1b5g96fETu/README.md) · [下一期（第 173 期） →](../2026-08-09_BV1rYuS6KER6/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=172) · [← 上一期（第 171 期）](../2026-07-26_BV1b5g96fETu/README.md) · [下一期（第 173 期） →](../2026-08-09_BV1rYuS6KER6/README.md)
 
 # 第 172 期｜盘点一周AI大事(8月2日)｜DeepSeek屠榜
 

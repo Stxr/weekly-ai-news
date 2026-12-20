@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 154 期）](../2026-03-29_BV19qX9B3E95/README.md) · [下一期（第 156 期） →](../2026-04-12_BV1ieDXBqEeK/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=155) · [← 上一期（第 154 期）](../2026-03-29_BV19qX9B3E95/README.md) · [下一期（第 156 期） →](../2026-04-12_BV1ieDXBqEeK/README.md)
 
 # 第 155 期｜盘点一周AI大事(4月5日)｜叫AI老公多干活
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 152 期）](../2026-03-15_BV1KQw3zNE8g/README.md) · [下一期（第 154 期） →](../2026-03-29_BV19qX9B3E95/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=153) · [← 上一期（第 152 期）](../2026-03-15_BV1KQw3zNE8g/README.md) · [下一期（第 154 期） →](../2026-03-29_BV19qX9B3E95/README.md)
 
 # 第 153 期｜盘点一周AI大事(3月22日)｜OpenAI红色警报
 

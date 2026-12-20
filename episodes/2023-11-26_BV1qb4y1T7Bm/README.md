@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 032 期）](../2023-11-19_BV1gQ4y1b7do/README.md) · [下一期（第 034 期） →](../2023-12-03_BV1bb4y1K7Vf/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=33) · [← 上一期（第 032 期）](../2023-11-19_BV1gQ4y1b7do/README.md) · [下一期（第 034 期） →](../2023-12-03_BV1bb4y1K7Vf/README.md)
 
 # 第 033 期｜盘点一周AI大事(11月26日)｜AGI是工具还是生命？
 

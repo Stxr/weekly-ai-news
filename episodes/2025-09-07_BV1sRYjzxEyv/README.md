@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 124 期）](../2025-08-31_BV1w2aVz3Eqc/README.md) · [下一期（第 126 期） →](../2025-09-14_BV1VbpAz6EGe/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=125) · [← 上一期（第 124 期）](../2025-08-31_BV1w2aVz3Eqc/README.md) · [下一期（第 126 期） →](../2025-09-14_BV1VbpAz6EGe/README.md)
 
 # 第 125 期｜盘点一周AI大事(9月7日)｜AI预设MBTI
 

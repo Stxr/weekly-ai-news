@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 123 期）](../2025-08-24_BV17KeHztEqQ/README.md) · [下一期（第 125 期） →](../2025-09-07_BV1sRYjzxEyv/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=124) · [← 上一期（第 123 期）](../2025-08-24_BV17KeHztEqQ/README.md) · [下一期（第 125 期） →](../2025-09-07_BV1sRYjzxEyv/README.md)
 
 # 第 124 期｜盘点一周AI大事(8月31日)｜Google发布最强图像模型
 

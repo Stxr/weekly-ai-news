@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 010 期）](../2023-05-21_BV1hk4y1s7eH/README.md) · [下一期（第 012 期） →](../2023-06-04_BV11P411D76k/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=11) · [← 上一期（第 010 期）](../2023-05-21_BV1hk4y1s7eH/README.md) · [下一期（第 012 期） →](../2023-06-04_BV11P411D76k/README.md)
 
 # 第 011 期｜盘点一周AI大事(5月28日)｜AI越来越像人类，人类却想成为AI
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 001 期）](../2023-03-19_BV1p84y1w7vW/README.md) · [下一期（第 003 期） →](../2023-04-02_BV1zs4y177UM/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=2) · [← 上一期（第 001 期）](../2023-03-19_BV1p84y1w7vW/README.md) · [下一期（第 003 期） →](../2023-04-02_BV1zs4y177UM/README.md)
 
 # 第 002 期｜AI进入逃逸速度｜盘点本周AI大事件(3月26日)
 

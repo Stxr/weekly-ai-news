@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 113 期）](../2025-06-15_BV1mQM8zBEzj/README.md) · [下一期（第 115 期） →](../2025-06-29_BV1qb3AznEQV/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=114) · [← 上一期（第 113 期）](../2025-06-15_BV1mQM8zBEzj/README.md) · [下一期（第 115 期） →](../2025-06-29_BV1qb3AznEQV/README.md)
 
 # 第 114 期｜盘点一周AI大事(6月22日)｜GPT5发布时间曝光
 

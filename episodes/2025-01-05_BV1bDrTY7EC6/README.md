@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 089 期）](../2024-12-29_BV1SC6hYLEhC/README.md) · [下一期（第 091 期） →](../2025-01-12_BV1sKcVegEry/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=90) · [← 上一期（第 089 期）](../2024-12-29_BV1SC6hYLEhC/README.md) · [下一期（第 091 期） →](../2025-01-12_BV1sKcVegEry/README.md)
 
 # 第 090 期｜盘点一周AI大事(1月5日)｜机器人教师上岗
 

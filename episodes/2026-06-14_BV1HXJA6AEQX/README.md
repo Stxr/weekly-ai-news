@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 164 期）](../2026-06-07_BV1AgEh6kEad/README.md) · [下一期（第 166 期） →](../2026-06-21_BV1amjf6AEvp/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=165) · [← 上一期（第 164 期）](../2026-06-07_BV1AgEh6kEad/README.md) · [下一期（第 166 期） →](../2026-06-21_BV1amjf6AEvp/README.md)
 
 # 第 165 期｜盘点一周AI大事(6月14日)｜Fable 5拔网线
 

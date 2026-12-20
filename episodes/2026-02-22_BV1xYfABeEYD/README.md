@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 148 期）](../2026-02-15_BV1UPZtBiEFS/README.md) · [下一期（第 150 期） →](../2026-03-01_BV16iPuzsE2L/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=149) · [← 上一期（第 148 期）](../2026-02-15_BV1UPZtBiEFS/README.md) · [下一期（第 150 期） →](../2026-03-01_BV16iPuzsE2L/README.md)
 
 # 第 149 期｜盘点一周AI大事(2月22日)｜不赚钱拔网线，龙虾7小时赚1万
 

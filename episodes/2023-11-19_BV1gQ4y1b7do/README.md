@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 031 期）](../2023-11-12_BV1MN41137uk/README.md) · [下一期（第 033 期） →](../2023-11-26_BV1qb4y1T7Bm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=32) · [← 上一期（第 031 期）](../2023-11-12_BV1MN41137uk/README.md) · [下一期（第 033 期） →](../2023-11-26_BV1qb4y1T7Bm/README.md)
 
 # 第 032 期｜盘点一周AI大事(11月19日)｜AI发展受挫
 

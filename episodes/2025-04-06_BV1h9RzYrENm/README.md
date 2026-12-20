@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 102 期）](../2025-03-30_BV1aJZrYWEsA/README.md) · [下一期（第 104 期） →](../2025-04-13_BV179dkYAEk7/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=103) · [← 上一期（第 102 期）](../2025-03-30_BV1aJZrYWEsA/README.md) · [下一期（第 104 期） →](../2025-04-13_BV179dkYAEk7/README.md)
 
 # 第 103 期｜盘点一周AI大事(4月6日)｜AI教你调情，最强开源模型发布
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 107 期）](../2025-05-04_BV1hZVAz7Eom/README.md) · [下一期（第 109 期） →](../2025-05-18_BV1Z9JGzYEM1/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=108) · [← 上一期（第 107 期）](../2025-05-04_BV1hZVAz7Eom/README.md) · [下一期（第 109 期） →](../2025-05-18_BV1Z9JGzYEM1/README.md)
 
 # 第 108 期｜盘点一周AI大事(5月11日)｜Gemini重夺地表最强
 

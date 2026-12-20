@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 004 期）](../2023-04-09_BV1c84y1M7HR/README.md) · [下一期（第 006 期） →](../2023-04-23_BV1AM41157Pr/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=5) · [← 上一期（第 004 期）](../2023-04-09_BV1c84y1M7HR/README.md) · [下一期（第 006 期） →](../2023-04-23_BV1AM41157Pr/README.md)
 
 # 第 005 期｜盘点本周AI大事(4月16日)｜AI吃鸡游戏迎来新巨头
 

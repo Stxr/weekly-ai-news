@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 175 期）](../2026-08-23_BV1z38h6cEPd/README.md) · [下一期（第 177 期） →](../2026-09-06_BV13PbW6fEAX/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=176) · [← 上一期（第 175 期）](../2026-08-23_BV1z38h6cEPd/README.md) · [下一期（第 177 期） →](../2026-09-06_BV13PbW6fEAX/README.md)
 
 # 第 176 期｜盘点一周AI大事(8月30日)｜OpenAI年底实现AGI
 

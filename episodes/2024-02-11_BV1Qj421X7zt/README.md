@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 043 期）](../2024-02-03_BV1ep421Z7jV/README.md) · [下一期（第 045 期） →](../2024-02-19_BV16W421N7uC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=44) · [← 上一期（第 043 期）](../2024-02-03_BV1ep421Z7jV/README.md) · [下一期（第 045 期） →](../2024-02-19_BV16W421N7uC/README.md)
 
 # 第 044 期｜盘点一周AI大事(2月11日)｜OpenAI要用AI智能体接管移动设备
 

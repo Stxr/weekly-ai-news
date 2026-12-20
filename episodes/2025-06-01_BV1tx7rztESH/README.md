@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 110 期）](../2025-05-25_BV1zHj3zREt4/README.md) · [下一期（第 112 期） →](../2025-06-08_BV1mST9zPEFE/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=111) · [← 上一期（第 110 期）](../2025-05-25_BV1zHj3zREt4/README.md) · [下一期（第 112 期） →](../2025-06-08_BV1mST9zPEFE/README.md)
 
 # 第 111 期｜盘点一周AI大事(6月1日)｜AI修改自己代码完成进化
 

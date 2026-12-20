@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 114 期）](../2025-06-22_BV1FFKWzAEwS/README.md) · [下一期（第 116 期） →](../2025-07-06_BV1EQ3BzHEE5/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=115) · [← 上一期（第 114 期）](../2025-06-22_BV1FFKWzAEwS/README.md) · [下一期（第 116 期） →](../2025-07-06_BV1EQ3BzHEE5/README.md)
 
 # 第 115 期｜盘点一周AI大事(6月29日)｜机器人赛博义体上线
 

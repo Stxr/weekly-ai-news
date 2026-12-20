@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 179 期）](../2026-09-20_BV1jxez6tE3B/README.md) · [下一期（第 181 期） →](../2026-10-04_BV1kdH765EpR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=180) · [← 上一期（第 179 期）](../2026-09-20_BV1jxez6tE3B/README.md) · [下一期（第 181 期） →](../2026-10-04_BV1kdH765EpR/README.md)
 
 # 第 180 期｜盘点一周AI大事(9月27日)｜Opus 5.5碾压GPT
 

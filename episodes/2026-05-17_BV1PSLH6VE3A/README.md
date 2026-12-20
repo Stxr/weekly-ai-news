@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 160 期）](../2026-05-10_BV1C75J6YEKM/README.md) · [下一期（第 162 期） →](../2026-05-24_BV1RHGH6DEPy/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=161) · [← 上一期（第 160 期）](../2026-05-10_BV1C75J6YEKM/README.md) · [下一期（第 162 期） →](../2026-05-24_BV1RHGH6DEPy/README.md)
 
 # 第 161 期｜盘点一周AI大事(5月17日)｜AI终于正常说话
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 184 期）](../2026-10-25_BV1FbnS6FE3e/README.md) · [下一期（第 186 期） →](../2026-11-08_BV1yvWH6wEnR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=185) · [← 上一期（第 184 期）](../2026-10-25_BV1FbnS6FE3e/README.md) · [下一期（第 186 期） →](../2026-11-08_BV1yvWH6wEnR/README.md)
 
 # 第 185 期｜盘点一周AI大事(11月1日)｜Gemini重夺最强
 

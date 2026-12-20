@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 137 期）](../2025-11-30_BV1uXSqBjExn/README.md) · [下一期（第 139 期） →](../2025-12-14_BV17pmzBoENM/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=138) · [← 上一期（第 137 期）](../2025-11-30_BV1uXSqBjExn/README.md) · [下一期（第 139 期） →](../2025-12-14_BV17pmzBoENM/README.md)
 
 # 第 138 期｜盘点一周AI大事(12月7日)｜GPT5.2下周发布
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 091 期）](../2025-01-12_BV1sKcVegEry/README.md) · [下一期（第 093 期） →](../2025-01-26_BV12LfzYGEn6/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=92) · [← 上一期（第 091 期）](../2025-01-12_BV1sKcVegEry/README.md) · [下一期（第 093 期） →](../2025-01-26_BV12LfzYGEn6/README.md)
 
 # 第 092 期｜盘点一周AI大事(1月19日)｜AI复活猛犸象
 

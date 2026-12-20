@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 115 期）](../2025-06-29_BV1qb3AznEQV/README.md) · [下一期（第 117 期） →](../2025-07-13_BV1mguwzdENE/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=116) · [← 上一期（第 115 期）](../2025-06-29_BV1qb3AznEQV/README.md) · [下一期（第 117 期） →](../2025-07-13_BV1mguwzdENE/README.md)
 
 # 第 116 期｜盘点一周AI大事(7月6日)｜AI合成人类
 

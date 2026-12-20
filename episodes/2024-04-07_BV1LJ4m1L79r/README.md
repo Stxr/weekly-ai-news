@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 051 期）](../2024-03-31_BV1eZ421q7hC/README.md) · [下一期（第 053 期） →](../2024-04-14_BV1ii421f7fc/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=52) · [← 上一期（第 051 期）](../2024-03-31_BV1eZ421q7hC/README.md) · [下一期（第 053 期） →](../2024-04-14_BV1ii421f7fc/README.md)
 
 # 第 052 期｜盘点一周AI大事(4月7日)｜AI算力瓶颈迎来量子计算
 

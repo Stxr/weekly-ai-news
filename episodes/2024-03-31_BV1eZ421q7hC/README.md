@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 050 期）](../2024-03-24_BV1Kx421k7hJ/README.md) · [下一期（第 052 期） →](../2024-04-07_BV1LJ4m1L79r/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=51) · [← 上一期（第 050 期）](../2024-03-24_BV1Kx421k7hJ/README.md) · [下一期（第 052 期） →](../2024-04-07_BV1LJ4m1L79r/README.md)
 
 # 第 051 期｜盘点一周AI大事(3月31日)｜马斯克说Grok 2将是地表最强大模型
 

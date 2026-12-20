@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 080 期）](../2024-10-27_BV1Wf1uYWEPP/README.md) · [下一期（第 082 期） →](../2024-11-10_BV1KKmkYdEBV/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=81) · [← 上一期（第 080 期）](../2024-10-27_BV1Wf1uYWEPP/README.md) · [下一期（第 082 期） →](../2024-11-10_BV1KKmkYdEBV/README.md)
 
 # 第 081 期｜盘点一周AI大事(11月3日)｜AI拐点之战美国大选
 

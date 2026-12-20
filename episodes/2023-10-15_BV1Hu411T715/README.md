@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 026 期）](../2023-10-08_BV1cm4y1g7t6/README.md) · [下一期（第 028 期） →](../2023-10-22_BV1GC4y137qT/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=27) · [← 上一期（第 026 期）](../2023-10-08_BV1cm4y1g7t6/README.md) · [下一期（第 028 期） →](../2023-10-22_BV1GC4y137qT/README.md)
 
 # 第 027 期｜盘点一周AI大事(10月15日)｜OpenAI称已内部实现AGI，目标是超级智能ASI
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 002 期）](../2023-03-26_BV1CV4y1D7oi/README.md) · [下一期（第 004 期） →](../2023-04-09_BV1c84y1M7HR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=3) · [← 上一期（第 002 期）](../2023-03-26_BV1CV4y1D7oi/README.md) · [下一期（第 004 期） →](../2023-04-09_BV1c84y1M7HR/README.md)
 
 # 第 003 期｜盘点本周AI大事件(4月2日)｜人类已进入AI战争前夕
 

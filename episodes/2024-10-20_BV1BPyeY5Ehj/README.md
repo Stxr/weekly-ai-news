@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 078 期）](../2024-10-13_BV1CP2rY5EWn/README.md) · [下一期（第 080 期） →](../2024-10-27_BV1Wf1uYWEPP/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=79) · [← 上一期（第 078 期）](../2024-10-13_BV1CP2rY5EWn/README.md) · [下一期（第 080 期） →](../2024-10-27_BV1Wf1uYWEPP/README.md)
 
 # 第 079 期｜盘点一周AI大事(10月20日)｜牛顿AI发现物理定律，开源大模型击败GPT4o
 

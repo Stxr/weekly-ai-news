@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 141 期）](../2025-12-28_BV1M2vkBREU8/README.md) · [下一期（第 143 期） →](../2026-01-11_BV1yP6ZBTEFp/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=142) · [← 上一期（第 141 期）](../2025-12-28_BV1M2vkBREU8/README.md) · [下一期（第 143 期） →](../2026-01-11_BV1yP6ZBTEFp/README.md)
 
 # 第 142 期｜盘点一周AI大事(1月4日)｜Google包揽年度最佳模型
 

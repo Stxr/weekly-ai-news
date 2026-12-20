@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 020 期）](../2023-07-30_BV1zm4y1s7EZ/README.md) · [下一期（第 022 期） →](../2023-08-13_BV1rm4y1p7xS/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=21) · [← 上一期（第 020 期）](../2023-07-30_BV1zm4y1s7EZ/README.md) · [下一期（第 022 期） →](../2023-08-13_BV1rm4y1p7xS/README.md)
 
 # 第 021 期｜盘点一周AI大事(8月6日)｜ GPT5预计年底发布，有望达成AGI
 

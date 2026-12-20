@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 140 期）](../2025-12-21_BV1vwqSBRENM/README.md) · [下一期（第 142 期） →](../2026-01-04_BV1hWi7B4EQ8/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=141) · [← 上一期（第 140 期）](../2025-12-21_BV1vwqSBRENM/README.md) · [下一期（第 142 期） →](../2026-01-04_BV1hWi7B4EQ8/README.md)
 
 # 第 141 期｜盘点一周AI大事(12月28日)｜最强开源大模型易主
 

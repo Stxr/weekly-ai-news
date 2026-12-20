@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 138 期）](../2025-12-07_BV1kUmABPECG/README.md) · [下一期（第 140 期） →](../2025-12-21_BV1vwqSBRENM/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=139) · [← 上一期（第 138 期）](../2025-12-07_BV1kUmABPECG/README.md) · [下一期（第 140 期） →](../2025-12-21_BV1vwqSBRENM/README.md)
 
 # 第 139 期｜盘点一周AI大事(12月7日)｜首个AGI模型问世
 

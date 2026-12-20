@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 117 期）](../2025-07-13_BV1mguwzdENE/README.md) · [下一期（第 119 期） →](../2025-07-28_BV11d8nz8EYm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=118) · [← 上一期（第 117 期）](../2025-07-13_BV1mguwzdENE/README.md) · [下一期（第 119 期） →](../2025-07-28_BV11d8nz8EYm/README.md)
 
 # 第 118 期｜盘点一周AI大事(7月20日)｜AI宠物翻译，机器人坐地铁送外卖
 

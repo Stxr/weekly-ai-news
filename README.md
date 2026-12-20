@@ -2,8 +2,10 @@
 
 > 按周追踪全球人工智能前沿动态、大模型发布、开源项目与行业里程碑，内容整理自 B 站 UP 主 **产品君** [《AI生产力》](https://space.bilibili.com/1845434732/channel/collectiondetail?sid=3392052) 栏目《盘点一周 AI 大事》全系列。
 
+🌐 **在线检索与阅读页（GitHub Pages）**：**[https://stxr.github.io/weekly-ai-news/](https://stxr.github.io/weekly-ai-news/)**
+
 - **收录范围**：`2023-03-19` ～ `2026-12-20`，共 **192 期**，累计整理 **2,830 条** AI 资讯与 **2,137 条**参考链接
-- **浏览方式**：点击下方目录中的任意期次即可阅读按主题整理后的本期完整内容与项目链接（GitHub / Hugging Face / 论文 / 官网）；每期目录同时保留原始字幕便于检索对照
+- **浏览方式**：可直接在 [GitHub Pages 发布页](https://stxr.github.io/weekly-ai-news/) 按关键词、年份与领域检索阅读，或点击下方目录查看各期 Markdown 整理页；每期目录同时保留原始字幕便于检索对照
 - **结构化索引**：[episodes.json](./episodes.json) · [episodes.csv](./episodes.csv)
 
 **按年份跳转**：[2026 年（51 期）](#2026-年) · [2025 年（52 期）](#2025-年) · [2024 年（51 期）](#2024-年) · [2023 年（38 期）](#2023-年)

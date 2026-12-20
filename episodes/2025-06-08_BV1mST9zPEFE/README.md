@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 111 期）](../2025-06-01_BV1tx7rztESH/README.md) · [下一期（第 113 期） →](../2025-06-15_BV1mQM8zBEzj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=112) · [← 上一期（第 111 期）](../2025-06-01_BV1tx7rztESH/README.md) · [下一期（第 113 期） →](../2025-06-15_BV1mQM8zBEzj/README.md)
 
 # 第 112 期｜盘点一周AI大事(6月8日)｜最强大模型再次易主
 

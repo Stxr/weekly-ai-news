@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 186 期）](../2026-11-08_BV1yvWH6wEnR/README.md) · [下一期（第 188 期） →](../2026-11-22_BV1HSy5z3E3r/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=187) · [← 上一期（第 186 期）](../2026-11-08_BV1yvWH6wEnR/README.md) · [下一期（第 188 期） →](../2026-11-22_BV1HSy5z3E3r/README.md)
 
 # 第 187 期｜盘点一周AI大事(11月15日)｜三傻决战年度最强
 

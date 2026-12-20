@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 161 期）](../2026-05-17_BV1PSLH6VE3A/README.md) · [下一期（第 163 期） →](../2026-05-31_BV1eFVS6YEat/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=162) · [← 上一期（第 161 期）](../2026-05-17_BV1PSLH6VE3A/README.md) · [下一期（第 163 期） →](../2026-05-31_BV1eFVS6YEat/README.md)
 
 # 第 162 期｜盘点一周AI大事(5月24日)｜最强AI同声传译
 

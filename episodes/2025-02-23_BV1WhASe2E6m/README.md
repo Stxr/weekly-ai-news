@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 096 期）](../2025-02-16_BV1UfAVeDEMg/README.md) · [下一期（第 098 期） →](../2025-03-02_BV1g498YLEmc/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=97) · [← 上一期（第 096 期）](../2025-02-16_BV1UfAVeDEMg/README.md) · [下一期（第 098 期） →](../2025-03-02_BV1g498YLEmc/README.md)
 
 # 第 097 期｜盘点一周AI大事(2月23日)｜GPT4.5下周上线，5月上线GPT5
 

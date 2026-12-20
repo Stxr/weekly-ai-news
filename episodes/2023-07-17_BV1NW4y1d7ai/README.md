@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 017 期）](../2023-07-09_BV19a4y1F71V/README.md) · [下一期（第 019 期） →](../2023-07-23_BV1pX4y1n7s7/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=18) · [← 上一期（第 017 期）](../2023-07-09_BV19a4y1F71V/README.md) · [下一期（第 019 期） →](../2023-07-23_BV1pX4y1n7s7/README.md)
 
 # 第 018 期｜盘点一周AI大事(7月17日)｜好莱坞启用AI演员和编剧
 

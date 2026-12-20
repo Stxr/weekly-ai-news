@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 106 期）](../2025-04-27_BV1WXLqziEHA/README.md) · [下一期（第 108 期） →](../2025-05-11_BV1DeEgzyEbY/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=107) · [← 上一期（第 106 期）](../2025-04-27_BV1WXLqziEHA/README.md) · [下一期（第 108 期） →](../2025-05-11_BV1DeEgzyEbY/README.md)
 
 # 第 107 期｜盘点一周AI大事(5月4日)｜跟ChatGPT结婚？？
 

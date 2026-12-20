@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 011 期）](../2023-05-28_BV1sm4y1b79x/README.md) · [下一期（第 013 期） →](../2023-06-11_BV1GP411B7Mk/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=12) · [← 上一期（第 011 期）](../2023-05-28_BV1sm4y1b79x/README.md) · [下一期（第 013 期） →](../2023-06-11_BV1GP411B7Mk/README.md)
 
 # 第 012 期｜盘点一周AI大事(6月4日)｜人类相信AI会导致人类灭绝
 

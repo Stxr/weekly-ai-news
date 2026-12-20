@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 158 期）](../2026-04-27_BV1YooeBhEfj/README.md) · [下一期（第 160 期） →](../2026-05-10_BV1C75J6YEKM/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=159) · [← 上一期（第 158 期）](../2026-04-27_BV1YooeBhEfj/README.md) · [下一期（第 160 期） →](../2026-05-10_BV1C75J6YEKM/README.md)
 
 # 第 159 期｜盘点一周AI大事(5月3日)｜Google上线AI口语陪练
 

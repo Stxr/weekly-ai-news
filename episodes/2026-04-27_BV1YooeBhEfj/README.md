@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 157 期）](../2026-04-19_BV1hBdfBoEGj/README.md) · [下一期（第 159 期） →](../2026-05-04_BV119RFBmEeS/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=158) · [← 上一期（第 157 期）](../2026-04-19_BV1hBdfBoEGj/README.md) · [下一期（第 159 期） →](../2026-05-04_BV119RFBmEeS/README.md)
 
 # 第 158 期｜盘点一周AI大事(4月26日)｜OpenAI王炸两连
 

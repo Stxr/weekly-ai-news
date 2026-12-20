@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 121 期）](../2025-08-10_BV1pKbKzyEJu/README.md) · [下一期（第 123 期） →](../2025-08-24_BV17KeHztEqQ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=122) · [← 上一期（第 121 期）](../2025-08-10_BV1pKbKzyEJu/README.md) · [下一期（第 123 期） →](../2025-08-24_BV17KeHztEqQ/README.md)
 
 # 第 122 期｜盘点一周AI大事(8月17日)｜奥特曼揭秘GPT6
 

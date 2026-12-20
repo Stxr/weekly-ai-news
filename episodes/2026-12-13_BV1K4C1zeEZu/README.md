@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 190 期）](../2026-12-06_BV1SBCgzuEJD/README.md) · [下一期（第 192 期） →](../2026-12-20_BV1TQUszsEVF/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=191) · [← 上一期（第 190 期）](../2026-12-06_BV1SBCgzuEJD/README.md) · [下一期（第 192 期） →](../2026-12-20_BV1TQUszsEVF/README.md)
 
 # 第 191 期｜盘点一周AI大事(12月13日)｜GPT6.3重夺最强
 

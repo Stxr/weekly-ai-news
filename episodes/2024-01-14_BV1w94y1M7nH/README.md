@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 039 期）](../2024-01-06_BV1g64y1K7Rx/README.md) · [下一期（第 041 期） →](../2024-01-21_BV1Te41127aB/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=40) · [← 上一期（第 039 期）](../2024-01-06_BV1g64y1K7Rx/README.md) · [下一期（第 041 期） →](../2024-01-21_BV1Te41127aB/README.md)
 
 # 第 040 期｜盘点一周AI大事(1月14日)｜GPT5能力指数级提升
 

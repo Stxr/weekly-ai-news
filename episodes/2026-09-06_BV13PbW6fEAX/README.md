@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 176 期）](../2026-08-30_BV1fztH6AEVd/README.md) · [下一期（第 178 期） →](../2026-09-13_BV17MYi6JEbx/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=177) · [← 上一期（第 176 期）](../2026-08-30_BV1fztH6AEVd/README.md) · [下一期（第 178 期） →](../2026-09-13_BV17MYi6JEbx/README.md)
 
 # 第 177 期｜盘点一周AI大事(9月6日)｜GPT6上线摸到AGI门槛
 

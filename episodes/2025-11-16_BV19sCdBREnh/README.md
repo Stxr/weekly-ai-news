@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 134 期）](../2025-11-09_BV1bHkXBTEzr/README.md) · [下一期（第 136 期） →](../2025-11-23_BV1kxUMB7Euh/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=135) · [← 上一期（第 134 期）](../2025-11-09_BV1bHkXBTEzr/README.md) · [下一期（第 136 期） →](../2025-11-23_BV1kxUMB7Euh/README.md)
 
 # 第 135 期｜盘点一周AI大事(11月16日)｜AI自己玩原神
 

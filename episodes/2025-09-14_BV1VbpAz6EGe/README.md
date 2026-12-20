@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 125 期）](../2025-09-07_BV1sRYjzxEyv/README.md) · [下一期（第 127 期） →](../2025-09-21_BV1p6JdzwERm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=126) · [← 上一期（第 125 期）](../2025-09-07_BV1sRYjzxEyv/README.md) · [下一期（第 127 期） →](../2025-09-21_BV1p6JdzwERm/README.md)
 
 # 第 126 期｜盘点一周AI大事(9月14日)｜Claude最强AI办公
 

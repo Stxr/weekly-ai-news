@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 127 期）](../2025-09-21_BV1p6JdzwERm/README.md) · [下一期（第 129 期） →](../2025-10-05_BV1JYxaz3E9o/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=128) · [← 上一期（第 127 期）](../2025-09-21_BV1p6JdzwERm/README.md) · [下一期（第 129 期） →](../2025-10-05_BV1JYxaz3E9o/README.md)
 
 # 第 128 期｜盘点一周AI大事(9月28日)｜ChatGPT上线私人秘书
 

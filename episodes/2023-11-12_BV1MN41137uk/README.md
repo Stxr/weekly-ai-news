@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 030 期）](../2023-11-06_BV1QN4y1S7vh/README.md) · [下一期（第 032 期） →](../2023-11-19_BV1gQ4y1b7do/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=31) · [← 上一期（第 030 期）](../2023-11-06_BV1QN4y1S7vh/README.md) · [下一期（第 032 期） →](../2023-11-19_BV1gQ4y1b7do/README.md)
 
 # 第 031 期｜盘点一周AI大事(11月12日)｜又是载入史册的一周
 

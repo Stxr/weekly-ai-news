@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 181 期）](../2026-10-04_BV1kdH765EpR/README.md) · [下一期（第 183 期） →](../2026-10-18_BV17Tn564EQR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=182) · [← 上一期（第 181 期）](../2026-10-04_BV1kdH765EpR/README.md) · [下一期（第 183 期） →](../2026-10-18_BV17Tn564EQR/README.md)
 
 # 第 182 期｜盘点一周AI大事(10月11日)｜GPT-7横扫菲尔兹
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 088 期）](../2024-12-22_BV15QCNYdEa5/README.md) · [下一期（第 090 期） →](../2025-01-05_BV1bDrTY7EC6/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=89) · [← 上一期（第 088 期）](../2024-12-22_BV15QCNYdEa5/README.md) · [下一期（第 090 期） →](../2025-01-05_BV1bDrTY7EC6/README.md)
 
 # 第 089 期｜盘点一周AI大事(12月29日)｜AI叛变人类
 

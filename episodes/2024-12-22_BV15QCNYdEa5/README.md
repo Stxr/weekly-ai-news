@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 087 期）](../2024-12-15_BV1E3qfYcEVy/README.md) · [下一期（第 089 期） →](../2024-12-29_BV1SC6hYLEhC/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=88) · [← 上一期（第 087 期）](../2024-12-15_BV1E3qfYcEVy/README.md) · [下一期（第 089 期） →](../2024-12-29_BV1SC6hYLEhC/README.md)
 
 # 第 088 期｜盘点一周AI大事(12月22日)｜人类世界是虚拟的
 

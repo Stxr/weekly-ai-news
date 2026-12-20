@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 018 期）](../2023-07-17_BV1NW4y1d7ai/README.md) · [下一期（第 020 期） →](../2023-07-30_BV1zm4y1s7EZ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=19) · [← 上一期（第 018 期）](../2023-07-17_BV1NW4y1d7ai/README.md) · [下一期（第 020 期） →](../2023-07-30_BV1zm4y1s7EZ/README.md)
 
 # 第 019 期｜盘点一周AI大事(7月23日)｜用人脑打造AI生物芯片
 

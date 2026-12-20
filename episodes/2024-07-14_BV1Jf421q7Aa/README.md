@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 064 期）](../2024-06-30_BV1Nf421Q7Qt/README.md) · [下一期（第 066 期） →](../2024-07-21_BV1Wz421i77X/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=65) · [← 上一期（第 064 期）](../2024-06-30_BV1Nf421Q7Qt/README.md) · [下一期（第 066 期） →](../2024-07-21_BV1Wz421i77X/README.md)
 
 # 第 065 期｜盘点一周AI大事(7月14日)｜OpenAI绝密模型曝光
 

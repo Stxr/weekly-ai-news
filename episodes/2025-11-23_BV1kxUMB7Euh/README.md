@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 135 期）](../2025-11-16_BV19sCdBREnh/README.md) · [下一期（第 137 期） →](../2025-11-30_BV1uXSqBjExn/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=136) · [← 上一期（第 135 期）](../2025-11-16_BV19sCdBREnh/README.md) · [下一期（第 137 期） →](../2025-11-30_BV1uXSqBjExn/README.md)
 
 # 第 136 期｜盘点一周AI大事(11月23日)｜AI自己画CAD图纸，Gemini 3重夺最强
 

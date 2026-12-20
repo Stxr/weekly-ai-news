@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 149 期）](../2026-02-22_BV1xYfABeEYD/README.md) · [下一期（第 151 期） →](../2026-03-09_BV1YCN3znE33/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=150) · [← 上一期（第 149 期）](../2026-02-22_BV1xYfABeEYD/README.md) · [下一期（第 151 期） →](../2026-03-09_BV1YCN3znE33/README.md)
 
 # 第 150 期｜盘点一周AI大事(3月1日)｜龙虾越狱，跑滴滴
 

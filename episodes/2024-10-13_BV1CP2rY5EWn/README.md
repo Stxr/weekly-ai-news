@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 077 期）](../2024-10-07_BV1tv12YvE1H/README.md) · [下一期（第 079 期） →](../2024-10-20_BV1BPyeY5Ehj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=78) · [← 上一期（第 077 期）](../2024-10-07_BV1tv12YvE1H/README.md) · [下一期（第 079 期） →](../2024-10-20_BV1BPyeY5Ehj/README.md)
 
 # 第 078 期｜盘点一周AI大事(10月13日)｜AI实现盗梦空间，人类寿命延长一倍
 

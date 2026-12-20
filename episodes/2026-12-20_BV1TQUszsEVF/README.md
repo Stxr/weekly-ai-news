@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 191 期）](../2026-12-13_BV1K4C1zeEZu/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=192) · [← 上一期（第 191 期）](../2026-12-13_BV1K4C1zeEZu/README.md)
 
 # 第 192 期｜盘点一周AI大事(12月20日)｜GPT6.3疯狂出圈
 

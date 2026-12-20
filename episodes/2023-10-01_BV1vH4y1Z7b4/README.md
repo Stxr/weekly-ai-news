@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 024 期）](../2023-09-24_BV1mp4y1w7WK/README.md) · [下一期（第 026 期） →](../2023-10-08_BV1cm4y1g7t6/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=25) · [← 上一期（第 024 期）](../2023-09-24_BV1mp4y1w7WK/README.md) · [下一期（第 026 期） →](../2023-10-08_BV1cm4y1g7t6/README.md)
 
 # 第 025 期｜盘点一周AI大事(10月1日)｜AI竞赛新格局形成
 

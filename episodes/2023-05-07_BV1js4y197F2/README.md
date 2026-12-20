@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 007 期）](../2023-04-29_BV1ho4y1w7BJ/README.md) · [下一期（第 009 期） →](../2023-05-15_BV1cV4y1k72Z/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=8) · [← 上一期（第 007 期）](../2023-04-29_BV1ho4y1w7BJ/README.md) · [下一期（第 009 期） →](../2023-05-15_BV1cV4y1k72Z/README.md)
 
 # 第 008 期｜盘点本周AI大事(5月7日)｜人类下岗序幕开启
 

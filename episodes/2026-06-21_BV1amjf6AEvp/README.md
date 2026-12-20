@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 165 期）](../2026-06-14_BV1HXJA6AEQX/README.md) · [下一期（第 167 期） →](../2026-06-28_BV1KeTu64EQg/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=166) · [← 上一期（第 165 期）](../2026-06-14_BV1HXJA6AEQX/README.md) · [下一期（第 167 期） →](../2026-06-28_BV1KeTu64EQg/README.md)
 
 # 第 166 期｜盘点一周AI大事(6月21日)｜Fable重新上线
 

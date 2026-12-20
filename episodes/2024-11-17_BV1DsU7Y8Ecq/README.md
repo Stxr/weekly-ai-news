@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 082 期）](../2024-11-10_BV1KKmkYdEBV/README.md) · [下一期（第 084 期） →](../2024-11-24_BV1ZcB4YrEDj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=83) · [← 上一期（第 082 期）](../2024-11-10_BV1KKmkYdEBV/README.md) · [下一期（第 084 期） →](../2024-11-24_BV1ZcB4YrEDj/README.md)
 
 # 第 083 期｜盘点一周AI大事(11月17日)｜Grok证明黎曼猜想？
 

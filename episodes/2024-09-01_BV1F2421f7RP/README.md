@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 071 期）](../2024-08-25_BV1Z2421Z779/README.md) · [下一期（第 073 期） →](../2024-09-08_BV1NxpqecEzY/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=72) · [← 上一期（第 071 期）](../2024-08-25_BV1Z2421Z779/README.md) · [下一期（第 073 期） →](../2024-09-08_BV1NxpqecEzY/README.md)
 
 # 第 072 期｜盘点一周AI大事(9月1日)｜GPT5“猎户座”来了
 

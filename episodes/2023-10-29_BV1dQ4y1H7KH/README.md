@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 028 期）](../2023-10-22_BV1GC4y137qT/README.md) · [下一期（第 030 期） →](../2023-11-06_BV1QN4y1S7vh/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=29) · [← 上一期（第 028 期）](../2023-10-22_BV1GC4y137qT/README.md) · [下一期（第 030 期） →](../2023-11-06_BV1QN4y1S7vh/README.md)
 
 # 第 029 期｜盘点一周AI大事(10月29日)｜AI发展逐渐离谱
 

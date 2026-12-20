@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 012 期）](../2023-06-04_BV11P411D76k/README.md) · [下一期（第 014 期） →](../2023-06-18_BV1sa4y1w7wt/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=13) · [← 上一期（第 012 期）](../2023-06-04_BV11P411D76k/README.md) · [下一期（第 014 期） →](../2023-06-18_BV1sa4y1w7wt/README.md)
 
 # 第 013 期｜盘点一周AI大事(6月11日)｜AI正在加剧各行业人类下岗
 

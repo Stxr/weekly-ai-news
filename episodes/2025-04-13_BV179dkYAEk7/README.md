@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 103 期）](../2025-04-06_BV1h9RzYrENm/README.md) · [下一期（第 105 期） →](../2025-04-21_BV1Gn51zqEbz/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=104) · [← 上一期（第 103 期）](../2025-04-06_BV1h9RzYrENm/README.md) · [下一期（第 105 期） →](../2025-04-21_BV1Gn51zqEbz/README.md)
 
 # 第 104 期｜盘点一周AI大事(4月13日)｜GPT4退役，o4 mini开测
 

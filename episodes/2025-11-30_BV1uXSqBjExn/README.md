@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 136 期）](../2025-11-23_BV1kxUMB7Euh/README.md) · [下一期（第 138 期） →](../2025-12-07_BV1kUmABPECG/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=137) · [← 上一期（第 136 期）](../2025-11-23_BV1kxUMB7Euh/README.md) · [下一期（第 138 期） →](../2025-12-07_BV1kUmABPECG/README.md)
 
 # 第 137 期｜盘点一周AI大事(11月30日)｜AI自己剪片子
 

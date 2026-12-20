@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 133 期）](../2025-11-02_BV1vByfBqEVR/README.md) · [下一期（第 135 期） →](../2025-11-16_BV19sCdBREnh/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=134) · [← 上一期（第 133 期）](../2025-11-02_BV1vByfBqEVR/README.md) · [下一期（第 135 期） →](../2025-11-16_BV19sCdBREnh/README.md)
 
 # 第 134 期｜盘点一周AI大事(11月9日)｜GPT5.1决战Gemini 3.0
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 146 期）](../2026-02-01_BV1CY6bB9EXC/README.md) · [下一期（第 148 期） →](../2026-02-15_BV1UPZtBiEFS/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=147) · [← 上一期（第 146 期）](../2026-02-01_BV1CY6bB9EXC/README.md) · [下一期（第 148 期） →](../2026-02-15_BV1UPZtBiEFS/README.md)
 
 # 第 147 期｜盘点一周AI大事(2月8日)｜AI替你相亲、AI当老板、AI狼人杀
 

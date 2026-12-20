@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [下一期（第 002 期） →](../2023-03-26_BV1CV4y1D7oi/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=1) · [下一期（第 002 期） →](../2023-03-26_BV1CV4y1D7oi/README.md)
 
 # 第 001 期｜见证AI历史｜盘点本周AI大事件(3月19日)
 

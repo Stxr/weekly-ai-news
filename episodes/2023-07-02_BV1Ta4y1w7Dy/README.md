@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 015 期）](../2023-06-25_BV17s4y1r7CM/README.md) · [下一期（第 017 期） →](../2023-07-09_BV19a4y1F71V/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=16) · [← 上一期（第 015 期）](../2023-06-25_BV17s4y1r7CM/README.md) · [下一期（第 017 期） →](../2023-07-09_BV19a4y1F71V/README.md)
 
 # 第 016 期｜盘点一周AI大事(7月2日)｜AI机器人出席联合国AI峰会
 

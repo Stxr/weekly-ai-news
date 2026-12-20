@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 155 期）](../2026-04-05_BV1TBSSB5EdX/README.md) · [下一期（第 157 期） →](../2026-04-19_BV1hBdfBoEGj/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=156) · [← 上一期（第 155 期）](../2026-04-05_BV1TBSSB5EdX/README.md) · [下一期（第 157 期） →](../2026-04-19_BV1hBdfBoEGj/README.md)
 
 # 第 156 期｜盘点一周AI大事(4月12日)｜Mythos太强不敢发布
 

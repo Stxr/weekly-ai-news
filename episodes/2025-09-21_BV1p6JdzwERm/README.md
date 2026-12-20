@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 126 期）](../2025-09-14_BV1VbpAz6EGe/README.md) · [下一期（第 128 期） →](../2025-09-28_BV1HjnfzuEUQ/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=127) · [← 上一期（第 126 期）](../2025-09-14_BV1VbpAz6EGe/README.md) · [下一期（第 128 期） →](../2025-09-28_BV1HjnfzuEUQ/README.md)
 
 # 第 127 期｜盘点一周AI大事(9月21日)｜逆转老年痴呆
 

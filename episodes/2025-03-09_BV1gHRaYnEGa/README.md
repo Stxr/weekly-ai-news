@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 098 期）](../2025-03-02_BV1g498YLEmc/README.md) · [下一期（第 100 期） →](../2025-03-16_BV1F9QhYfEbK/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=99) · [← 上一期（第 098 期）](../2025-03-02_BV1g498YLEmc/README.md) · [下一期（第 100 期） →](../2025-03-16_BV1F9QhYfEbK/README.md)
 
 # 第 099 期｜盘点一周AI大事(3月9日)｜OpenAI将发布AI员工，每月2万刀
 

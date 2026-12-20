@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 068 期）](../2024-08-04_BV1Bi421h7ud/README.md) · [下一期（第 070 期） →](../2024-08-18_BV1bz421B7Jm/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=69) · [← 上一期（第 068 期）](../2024-08-04_BV1Bi421h7ud/README.md) · [下一期（第 070 期） →](../2024-08-18_BV1bz421B7Jm/README.md)
 
 # 第 069 期｜盘点一周AI大事(8月11日)｜人脑是量子计算机
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 129 期）](../2025-10-05_BV1JYxaz3E9o/README.md) · [下一期（第 131 期） →](../2025-10-19_BV13YsPzCE7w/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=130) · [← 上一期（第 129 期）](../2025-10-05_BV1JYxaz3E9o/README.md) · [下一期（第 131 期） →](../2025-10-19_BV13YsPzCE7w/README.md)
 
 # 第 130 期｜盘点一周AI大事(10月12日)｜ChatGPT进化AI操作系统
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 143 期）](../2026-01-11_BV1yP6ZBTEFp/README.md) · [下一期（第 145 期） →](../2026-01-25_BV1FMz4BgEvt/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=144) · [← 上一期（第 143 期）](../2026-01-11_BV1yP6ZBTEFp/README.md) · [下一期（第 145 期） →](../2026-01-25_BV1FMz4BgEvt/README.md)
 
 # 第 144 期｜盘点一周AI大事(1月18日)｜OpenAI上演无间道
 

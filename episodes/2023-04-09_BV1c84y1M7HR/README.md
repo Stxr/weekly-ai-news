@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 003 期）](../2023-04-02_BV1zs4y177UM/README.md) · [下一期（第 005 期） →](../2023-04-16_BV18h4y1W78U/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=4) · [← 上一期（第 003 期）](../2023-04-02_BV1zs4y177UM/README.md) · [下一期（第 005 期） →](../2023-04-16_BV18h4y1W78U/README.md)
 
 # 第 004 期｜盘点本周AI大事(4月9日)｜人类限制AI已达成共识
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 085 期）](../2024-12-01_BV1nCzZYTEPC/README.md) · [下一期（第 087 期） →](../2024-12-15_BV1E3qfYcEVy/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=86) · [← 上一期（第 085 期）](../2024-12-01_BV1nCzZYTEPC/README.md) · [下一期（第 087 期） →](../2024-12-15_BV1E3qfYcEVy/README.md)
 
 # 第 086 期｜盘点一周AI大事(12月8日)｜马斯克打压OpenAI
 

@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 145 期）](../2026-01-25_BV1FMz4BgEvt/README.md) · [下一期（第 147 期） →](../2026-02-08_BV16ZcczxEnR/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=146) · [← 上一期（第 145 期）](../2026-01-25_BV1FMz4BgEvt/README.md) · [下一期（第 147 期） →](../2026-02-08_BV16ZcczxEnR/README.md)
 
 # 第 146 期｜盘点一周AI大事(2月1日)｜AI乌托邦魔幻开局
 

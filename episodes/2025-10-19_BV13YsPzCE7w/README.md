@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 130 期）](../2025-10-12_BV1qb43zjEXa/README.md) · [下一期（第 132 期） →](../2025-10-26_BV1KTs6zMEQh/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=131) · [← 上一期（第 130 期）](../2025-10-12_BV1qb43zjEXa/README.md) · [下一期（第 132 期） →](../2025-10-26_BV1KTs6zMEQh/README.md)
 
 # 第 131 期｜盘点一周AI大事(10月19日)｜Gemini 3.0逆天
 

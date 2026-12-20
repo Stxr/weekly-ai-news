@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 016 期）](../2023-07-02_BV1Ta4y1w7Dy/README.md) · [下一期（第 018 期） →](../2023-07-17_BV1NW4y1d7ai/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=17) · [← 上一期（第 016 期）](../2023-07-02_BV1Ta4y1w7Dy/README.md) · [下一期（第 018 期） →](../2023-07-17_BV1NW4y1d7ai/README.md)
 
 # 第 017 期｜盘点一周AI大事(7月9日)｜十年内会出现超级智能
 

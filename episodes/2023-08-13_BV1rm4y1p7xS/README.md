@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 021 期）](../2023-08-06_BV1Jh4y1F7c9/README.md) · [下一期（第 023 期） →](../2023-08-20_BV1F14y117wo/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=22) · [← 上一期（第 021 期）](../2023-08-06_BV1Jh4y1F7c9/README.md) · [下一期（第 023 期） →](../2023-08-20_BV1F14y117wo/README.md)
 
 # 第 022 期｜盘点一周AI大事(8月13日)｜ 数据是AI的新石油
 

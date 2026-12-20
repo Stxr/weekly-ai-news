@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 132 期）](../2025-10-26_BV1KTs6zMEQh/README.md) · [下一期（第 134 期） →](../2025-11-09_BV1bHkXBTEzr/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=133) · [← 上一期（第 132 期）](../2025-10-26_BV1KTs6zMEQh/README.md) · [下一期（第 134 期） →](../2025-11-09_BV1bHkXBTEzr/README.md)
 
 # 第 133 期｜盘点一周AI大事(11月2日)｜OpenAI放出AGI时间表
 

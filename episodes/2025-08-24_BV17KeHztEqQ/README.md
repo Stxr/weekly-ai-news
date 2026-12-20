@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 122 期）](../2025-08-17_BV1mwY2zVEVD/README.md) · [下一期（第 124 期） →](../2025-08-31_BV1w2aVz3Eqc/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=123) · [← 上一期（第 122 期）](../2025-08-17_BV1mwY2zVEVD/README.md) · [下一期（第 124 期） →](../2025-08-31_BV1w2aVz3Eqc/README.md)
 
 # 第 123 期｜盘点一周AI大事(8月24日)｜马斯克冲刺AGI
 

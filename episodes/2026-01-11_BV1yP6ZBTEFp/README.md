@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 142 期）](../2026-01-04_BV1hWi7B4EQ8/README.md) · [下一期（第 144 期） →](../2026-01-18_BV1Uqk4BcE3F/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=143) · [← 上一期（第 142 期）](../2026-01-04_BV1hWi7B4EQ8/README.md) · [下一期（第 144 期） →](../2026-01-18_BV1Uqk4BcE3F/README.md)
 
 # 第 143 期｜盘点一周AI大事(1月11日)｜最强人形机器人
 

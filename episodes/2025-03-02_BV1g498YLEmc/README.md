@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 097 期）](../2025-02-23_BV1WhASe2E6m/README.md) · [下一期（第 099 期） →](../2025-03-09_BV1gHRaYnEGa/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=98) · [← 上一期（第 097 期）](../2025-02-23_BV1WhASe2E6m/README.md) · [下一期（第 099 期） →](../2025-03-09_BV1gHRaYnEGa/README.md)
 
 # 第 098 期｜盘点一周AI大事(3月2日)｜DeepSeek R2即将发布
 

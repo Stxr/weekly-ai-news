@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>盘点一周 AI 大事（2023–2026）· AI 前沿周报知识库</title>
+  <meta name="description" content="按周追踪全球人工智能前沿动态、大模型发布、开源项目与行业里程碑，收录 2023–2026 年全部 192 期结构化内容与权威项目链接。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 22L14.5 9h3L23 22h-3.1l-1.1-3h-5.6l-1.1 3H9zm5.1-5.6h3.8L16 11.7l-1.9 4.7z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳转到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brandHome">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span class="brand-text">
+          <span class="brand-title">盘点一周 AI 大事</span>
+          <span class="brand-sub">Weekly AI Chronicle</span>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="站点导航">
+        <a class="nav-link" id="repoLink" href="https://github.com/Stxr/weekly-ai-news" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.05 11.05 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="nav-link" id="biliLink" href="https://space.bilibili.com/1845434732/channel/collectiondetail?sid=3392052" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M8 3l3 3M16 3l-3 3M9 12v2M15 12v2"/></svg>
+          <span>B站合集</span>
+        </a>
+        <button type="button" class="theme-toggle" id="themeToggle" title="切换浅色/深色主题">
+          <span class="theme-opt theme-opt-to-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="sr-only">切换到深色主题</span>
+          </span>
+          <span class="theme-opt theme-opt-to-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <span class="sr-only">切换到浅色主题</span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">WEEKLY AI ARCHIVE · <span id="heroRange">2023 – 2026</span></p>
+        <h1 class="hero-title">盘点一周 AI 大事</h1>
+        <p class="hero-desc">
+          按周记录全球人工智能从大模型浪潮、开源生态爆发到智能体与具身智能演进的完整轨迹。整理自 B 站 UP 主<strong>产品君《AI生产力》</strong>栏目，逐条提炼核心进展并附 GitHub、Hugging Face、论文及官方参考链接。
+        </p>
+        <div class="hero-stats" aria-label="归档统计">
+          <div class="stat-item">
+            <span class="stat-value" id="statEpisodes">—</span>
+            <span class="stat-label">完整收录期次</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statItems">—</span>
+            <span class="stat-label">结构化 AI 动态</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statLinks">—</span>
+            <span class="stat-label">开源与官方链接</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statUpdated">—</span>
+            <span class="stat-label">最近一期更新</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="年度分布概览">
+        <div class="hero-card-head">
+          <span class="hero-card-title">年度密度分布</span>
+          <span class="hero-card-hint">点击年份快速筛选</span>
+        </div>
+        <div class="year-bars" id="yearBars"></div>
+        <div class="hero-card-foot">
+          <span>每周一 00:00 自动扫描同步</span>
+          <button type="button" class="latest-jump" id="openLatestBtn">直达最新一期 →</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="controls-bar" aria-label="搜索与筛选">
+    <div class="container controls-inner">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="搜索模型、公司、开源项目或关键词（如 GPT-5、DeepSeek、Qwen、Sora、MCP、机器人…）"
+            autocomplete="off"
+            aria-label="搜索 AI 周报内容"
+          >
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <button type="button" class="clear-btn" id="clearSearchBtn" hidden aria-label="清除搜索">✕</button>
+        </div>
+
+        <div class="view-switch" role="tablist" aria-label="浏览模式">
+          <button type="button" class="view-btn is-active" id="viewEpisodesBtn" role="tab" aria-selected="true" data-view="episodes">
+            按期浏览
+          </button>
+          <button type="button" class="view-btn" id="viewItemsBtn" role="tab" aria-selected="false" data-view="items">
+            跨期资讯流
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="pill-group" id="yearPills" role="group" aria-label="按年份筛选"></div>
+        <div class="pill-divider" aria-hidden="true"></div>
+        <div class="pill-group" id="categoryPills" role="group" aria-label="按主题筛选"></div>
+      </div>
+
+      <div class="meta-row">
+        <p class="result-count" id="resultCount" aria-live="polite">正在加载数据…</p>
+        <div class="meta-tools">
+          <label class="toggle-check">
+            <input type="checkbox" id="linksOnlyCheck">
+            <span>仅看含链接条目</span>
+          </label>
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="desc">最新优先</option>
+            <option value="asc">最早优先</option>
+          </select>
+          <button type="button" class="reset-btn" id="resetFiltersBtn" hidden>重置筛选</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content" id="mainContent">
+    <div id="feedRoot" class="feed-root">
+      <div class="loading-state">正在加载 2023–2026 年 AI 周报归档…</div>
+    </div>
+    <div class="load-more-wrap" id="loadMoreWrap" hidden>
+      <button type="button" class="load-more-btn" id="loadMoreBtn">加载更多</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        内容整理自 B 站 UP 主 <strong>产品君</strong>
+        <a href="https://space.bilibili.com/1845434732/channel/collectiondetail?sid=3392052" target="_blank" rel="noopener noreferrer">《AI生产力》合集</a>
+        · 开源归档于
+        <a href="https://github.com/Stxr/weekly-ai-news" target="_blank" rel="noopener noreferrer">Stxr/weekly-ai-news</a>
+      </p>
+      <p class="footer-note">快捷键：<kbd>/</kbd> 搜索 · 弹窗内 <kbd>←</kbd> <kbd>→</kbd> 切换上下期 · <kbd>Esc</kbd> 关闭</p>
+    </div>
+  </footer>
+
+  <!-- Episode Reader Modal -->
+  <dialog id="episodeDialog" class="ep-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div class="dialog-header-left">
+          <span class="dialog-badge" id="dialogBadge">#000</span>
+          <span class="dialog-date" id="dialogDate"></span>
+          <span class="dialog-duration" id="dialogDuration"></span>
+        </div>
+        <div class="dialog-header-actions">
+          <button type="button" class="icon-btn" id="dialogPrevBtn" title="上一期 (←)" aria-label="上一期">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            <span class="btn-label">上一期</span>
+          </button>
+          <button type="button" class="icon-btn" id="dialogNextBtn" title="下一期 (→)" aria-label="下一期">
+            <span class="btn-label">下一期</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="dialogCopyBtn" title="复制本期直链">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <span class="btn-label" id="dialogCopyText">复制链接</span>
+          </button>
+          <a class="icon-btn primary-outline" id="dialogBiliLink" href="#" target="_blank" rel="noopener noreferrer">
+            <span>B站原视频 ↗</span>
+          </a>
+          <button type="button" class="close-btn" id="dialogCloseBtn" aria-label="关闭窗口" title="关闭 (Esc)">✕</button>
+        </div>
+      </header>
+
+      <div class="dialog-body" id="dialogBody">
+        <h2 class="dialog-title" id="dialogTitle"></h2>
+        <div class="dialog-overview" id="dialogOverview"></div>
+        <div class="dialog-cat-jump" id="dialogCatJump"></div>
+        <div class="dialog-sections" id="dialogSections"></div>
+        <footer class="dialog-footer" id="dialogFooter"></footer>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

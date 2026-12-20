@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md) · [← 上一期（第 014 期）](../2023-06-18_BV1sa4y1w7wt/README.md) · [下一期（第 016 期） →](../2023-07-02_BV1Ta4y1w7Dy/README.md)
+[← 返回总目录](../../README.md) · [在线阅读页](https://stxr.github.io/weekly-ai-news/#ep=15) · [← 上一期（第 014 期）](../2023-06-18_BV1sa4y1w7wt/README.md) · [下一期（第 016 期） →](../2023-07-02_BV1Ta4y1w7Dy/README.md)
 
 # 第 015 期｜盘点一周AI大事(6月25日)｜黑镜AI分身打工成真
 
