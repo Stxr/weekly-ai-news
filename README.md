@@ -6,24 +6,27 @@
 
 - **收录范围**：`2023-03-19` ～ `2026-12-20`（按发布日期正序排列）
 - **总期数**：**192 期**
-- **有字幕**：**190 期**（99.0%，已下载中文字幕 `.srt` 与纯文本 `.txt`）
-- **无字幕**：**2 期**
+- **字幕覆盖**：**192 / 192 期（100%）**
+  - B 站官方 AI 字幕（`ai-zh`）：**190 期**
+  - 本地下载原视频 + Whisper 识别补齐（`whisper-zh`）：**2 期**
 - **数据文件**：[episodes.json](./episodes.json) · [episodes.csv](./episodes.csv)
-- **目录结构**：每期独立一个文件夹 `episodes/<发布日期>_<BV号>/`，内含本期 `README.md`、标准字幕 `subtitle.<lang>.srt` 与去时间轴纯文本 `subtitle.<lang>.txt`。
+- **目录结构**：每期独立一个文件夹 `episodes/<发布日期>_<BV号>/`，内含本期 `README.md`、标准带时间轴字幕 `.srt` 与去时间轴纯文本 `.txt`。
 
 ### 按年份统计
 
-| 年份 | 期数 | 有字幕 | 无字幕 |
-| :--- | ---: | ---: | ---: |
-| 2023 | 38 | 37 | 1 |
-| 2024 | 51 | 51 | 0 |
-| 2025 | 52 | 52 | 0 |
-| 2026 | 51 | 50 | 1 |
+| 年份 | 期数 | B 站字幕 | 本地识别补齐 | 合计有字幕 |
+| :--- | ---: | ---: | ---: | ---: |
+| 2023 | 38 | 37 | 1 | 38 |
+| 2024 | 51 | 51 | 0 | 51 |
+| 2025 | 52 | 52 | 0 | 52 |
+| 2026 | 51 | 50 | 1 | 51 |
 
-### 无软字幕期次（共 2 期）
+### 本地下载视频并识别补齐的期次（共 2 期）
 
-- 第 012 期（2023-06-04）：[盘点一周AI大事(6月4日)｜人类相信AI会导致人类灭绝](https://www.bilibili.com/video/BV11P411D76k/)（`BV11P411D76k`）
-- 第 183 期（2026-10-18）：[盘点一周AI大事(10月18日)｜Fable 5.5年度最强](https://www.bilibili.com/video/BV17Tn564EQR/)（`BV17Tn564EQR`）
+原视频在 B 站无官方软字幕，已下载原视频并用 `mlx-whisper`（`whisper-large-v3-turbo`）识别并校对专有名词：
+
+- 第 012 期（2023-06-04）：[盘点一周AI大事(6月4日)｜人类相信AI会导致人类灭绝](episodes/2023-06-04_BV11P411D76k/README.md)（[BV11P411D76k](https://www.bilibili.com/video/BV11P411D76k/) · [SRT](episodes/2023-06-04_BV11P411D76k/subtitle.whisper-zh.srt) · [TXT](episodes/2023-06-04_BV11P411D76k/subtitle.whisper-zh.txt)）
+- 第 183 期（2026-10-18）：[盘点一周AI大事(10月18日)｜Fable 5.5年度最强](episodes/2026-10-18_BV17Tn564EQR/README.md)（[BV17Tn564EQR](https://www.bilibili.com/video/BV17Tn564EQR/) · [SRT](episodes/2026-10-18_BV17Tn564EQR/subtitle.whisper-zh.srt) · [TXT](episodes/2026-10-18_BV17Tn564EQR/subtitle.whisper-zh.txt)）
 
 ---
 
@@ -42,7 +45,7 @@
 | 009 | 2023-05-15 | [盘点一周AI大事(5月15日)｜AI的原子弹时刻](episodes/2023-05-15_BV1cV4y1k72Z/README.md) | [BV1cV4y1k72Z](https://www.bilibili.com/video/BV1cV4y1k72Z/) | 有（`ai-zh`） | [SRT](episodes/2023-05-15_BV1cV4y1k72Z/subtitle.ai-zh.srt) · [TXT](episodes/2023-05-15_BV1cV4y1k72Z/subtitle.ai-zh.txt) |
 | 010 | 2023-05-21 | [盘点一周AI大事(5月21日)｜AI机器人新一轮竞赛](episodes/2023-05-21_BV1hk4y1s7eH/README.md) | [BV1hk4y1s7eH](https://www.bilibili.com/video/BV1hk4y1s7eH/) | 有（`ai-zh`） | [SRT](episodes/2023-05-21_BV1hk4y1s7eH/subtitle.ai-zh.srt) · [TXT](episodes/2023-05-21_BV1hk4y1s7eH/subtitle.ai-zh.txt) |
 | 011 | 2023-05-28 | [盘点一周AI大事(5月28日)｜AI越来越像人类，人类却想成为AI](episodes/2023-05-28_BV1sm4y1b79x/README.md) | [BV1sm4y1b79x](https://www.bilibili.com/video/BV1sm4y1b79x/) | 有（`ai-zh`） | [SRT](episodes/2023-05-28_BV1sm4y1b79x/subtitle.ai-zh.srt) · [TXT](episodes/2023-05-28_BV1sm4y1b79x/subtitle.ai-zh.txt) |
-| 012 | 2023-06-04 | [盘点一周AI大事(6月4日)｜人类相信AI会导致人类灭绝](episodes/2023-06-04_BV11P411D76k/README.md) | [BV11P411D76k](https://www.bilibili.com/video/BV11P411D76k/) | 无 | — |
+| 012 | 2023-06-04 | [盘点一周AI大事(6月4日)｜人类相信AI会导致人类灭绝](episodes/2023-06-04_BV11P411D76k/README.md) | [BV11P411D76k](https://www.bilibili.com/video/BV11P411D76k/) | 有（本地识别 `whisper-zh`） | [SRT](episodes/2023-06-04_BV11P411D76k/subtitle.whisper-zh.srt) · [TXT](episodes/2023-06-04_BV11P411D76k/subtitle.whisper-zh.txt) |
 | 013 | 2023-06-11 | [盘点一周AI大事(6月11日)｜AI正在加剧各行业人类下岗](episodes/2023-06-11_BV1GP411B7Mk/README.md) | [BV1GP411B7Mk](https://www.bilibili.com/video/BV1GP411B7Mk/) | 有（`ai-zh`） | [SRT](episodes/2023-06-11_BV1GP411B7Mk/subtitle.ai-zh.srt) · [TXT](episodes/2023-06-11_BV1GP411B7Mk/subtitle.ai-zh.txt) |
 | 014 | 2023-06-18 | [盘点一周AI大事(6月18日)｜第一批AI已经出现了电子包浆](episodes/2023-06-18_BV1sa4y1w7wt/README.md) | [BV1sa4y1w7wt](https://www.bilibili.com/video/BV1sa4y1w7wt/) | 有（`ai-zh`） | [SRT](episodes/2023-06-18_BV1sa4y1w7wt/subtitle.ai-zh.srt) · [TXT](episodes/2023-06-18_BV1sa4y1w7wt/subtitle.ai-zh.txt) |
 | 015 | 2023-06-25 | [盘点一周AI大事(6月25日)｜黑镜AI分身打工成真](episodes/2023-06-25_BV17s4y1r7CM/README.md) | [BV17s4y1r7CM](https://www.bilibili.com/video/BV17s4y1r7CM/) | 有（`ai-zh`） | [SRT](episodes/2023-06-25_BV17s4y1r7CM/subtitle.ai-zh.srt) · [TXT](episodes/2023-06-25_BV17s4y1r7CM/subtitle.ai-zh.txt) |
@@ -213,7 +216,7 @@
 | 180 | 2026-09-27 | [盘点一周AI大事(9月27日)｜Opus 5.5碾压GPT](episodes/2026-09-27_BV1HPaa6kETJ/README.md) | [BV1HPaa6kETJ](https://www.bilibili.com/video/BV1HPaa6kETJ/) | 有（`ai-zh`） | [SRT](episodes/2026-09-27_BV1HPaa6kETJ/subtitle.ai-zh.srt) · [TXT](episodes/2026-09-27_BV1HPaa6kETJ/subtitle.ai-zh.txt) |
 | 181 | 2026-10-04 | [盘点一周AI大事(10月4日)｜Gemini重夺最强](episodes/2026-10-04_BV1kdH765EpR/README.md) | [BV1kdH765EpR](https://www.bilibili.com/video/BV1kdH765EpR/) | 有（`ai-zh`） | [SRT](episodes/2026-10-04_BV1kdH765EpR/subtitle.ai-zh.srt) · [TXT](episodes/2026-10-04_BV1kdH765EpR/subtitle.ai-zh.txt) |
 | 182 | 2026-10-11 | [盘点一周AI大事(10月11日)｜GPT-7横扫菲尔兹](episodes/2026-10-11_BV1p4pn6REh7/README.md) | [BV1p4pn6REh7](https://www.bilibili.com/video/BV1p4pn6REh7/) | 有（`ai-zh`） | [SRT](episodes/2026-10-11_BV1p4pn6REh7/subtitle.ai-zh.srt) · [TXT](episodes/2026-10-11_BV1p4pn6REh7/subtitle.ai-zh.txt) |
-| 183 | 2026-10-18 | [盘点一周AI大事(10月18日)｜Fable 5.5年度最强](episodes/2026-10-18_BV17Tn564EQR/README.md) | [BV17Tn564EQR](https://www.bilibili.com/video/BV17Tn564EQR/) | 无 | — |
+| 183 | 2026-10-18 | [盘点一周AI大事(10月18日)｜Fable 5.5年度最强](episodes/2026-10-18_BV17Tn564EQR/README.md) | [BV17Tn564EQR](https://www.bilibili.com/video/BV17Tn564EQR/) | 有（本地识别 `whisper-zh`） | [SRT](episodes/2026-10-18_BV17Tn564EQR/subtitle.whisper-zh.srt) · [TXT](episodes/2026-10-18_BV17Tn564EQR/subtitle.whisper-zh.txt) |
 | 184 | 2026-10-25 | [盘点一周AI大事(10月25日)｜12G显存跑满血DeepSeek](episodes/2026-10-25_BV1FbnS6FE3e/README.md) | [BV1FbnS6FE3e](https://www.bilibili.com/video/BV1FbnS6FE3e/) | 有（`ai-zh`） | [SRT](episodes/2026-10-25_BV1FbnS6FE3e/subtitle.ai-zh.srt) · [TXT](episodes/2026-10-25_BV1FbnS6FE3e/subtitle.ai-zh.txt) |
 | 185 | 2026-11-01 | [盘点一周AI大事(11月1日)｜Gemini重夺最强](episodes/2026-11-01_BV1Saxb6PEhv/README.md) | [BV1Saxb6PEhv](https://www.bilibili.com/video/BV1Saxb6PEhv/) | 有（`ai-zh`） | [SRT](episodes/2026-11-01_BV1Saxb6PEhv/subtitle.ai-zh.srt) · [TXT](episodes/2026-11-01_BV1Saxb6PEhv/subtitle.ai-zh.txt) |
 | 186 | 2026-11-08 | [盘点一周AI大事(11月8日)｜Fable 5.5代码生万物](episodes/2026-11-08_BV1yvWH6wEnR/README.md) | [BV1yvWH6wEnR](https://www.bilibili.com/video/BV1yvWH6wEnR/) | 有（`ai-zh`） | [SRT](episodes/2026-11-08_BV1yvWH6wEnR/subtitle.ai-zh.srt) · [TXT](episodes/2026-11-08_BV1yvWH6wEnR/subtitle.ai-zh.txt) |
