@@ -4,11 +4,11 @@
 
 🌐 **在线检索与阅读页（GitHub Pages）**：**[https://stxr.github.io/weekly-ai-news/](https://stxr.github.io/weekly-ai-news/)**
 
-- **收录范围**：`2023-03-19` ～ `2026-12-20`，共 **192 期**，累计整理 **2,830 条** AI 资讯与 **2,137 条**参考链接
+- **收录范围**：`2023-03-19` ～ `2026-12-27`，共 **193 期**，累计整理 **2,861 条** AI 资讯与 **2,168 条**参考链接
 - **浏览方式**：可直接在 [GitHub Pages 发布页](https://stxr.github.io/weekly-ai-news/) 按关键词、年份与领域检索阅读，或点击下方目录查看各期 Markdown 整理页；每期目录同时保留原始字幕便于检索对照
 - **结构化索引**：[episodes.json](./episodes.json) · [episodes.csv](./episodes.csv)
 
-**按年份跳转**：[2026 年（51 期）](#2026-年) · [2025 年（52 期）](#2025-年) · [2024 年（51 期）](#2024-年) · [2023 年（38 期）](#2023-年)
+**按年份跳转**：[2026 年（52 期）](#2026-年) · [2025 年（52 期）](#2025-年) · [2024 年（51 期）](#2024-年) · [2023 年（38 期）](#2023-年)
 
 ---
 
@@ -16,6 +16,7 @@
 
 | 期数 | 日期 | 本期内容（点开看完整整理） | 本期核心看点 | 原视频 |
 | :---: | :---: | :--- | :--- | :---: |
+| 193 | 2026-12-27 | [盘点一周AI大事(12月27日)｜GPT王炸模型Ada](episodes/2026-12-27_BV1ne2EzREZ2/README.md) | Claude 双模型升级至 5.6；OpenAI 预览 GPT-Ada；Kimi K3.2 Flash 亮相；FlashCUA 操作电脑；GNM 与 PixRenderer 展示三维角色制作 | [B站](https://www.bilibili.com/video/BV1ne2EzREZ2/) |
 | 192 | 2026-12-20 | [盘点一周AI大事(12月20日)｜GPT6.3疯狂出圈](episodes/2026-12-20_BV1TQUszsEVF/README.md) | ChatGPT 上线视频流桌面操控 Skydive；Gemini Helium、DeepSeek-V4.1-Flash 与 Mistral 5 Flash 同台竞技；Anthropic 发布 270 项 DNA 生物学猜想与 Agent 语言 Rattle；Physical Intelligence π1 实现 30 分钟连续家务 | [B站](https://www.bilibili.com/video/BV1TQUszsEVF/) |
 | 191 | 2026-12-13 | [盘点一周AI大事(12月13日)｜GPT6.3重夺最强](episodes/2026-12-13_BV1K4C1zeEZu/README.md) | OpenAI 发布 GPT-6.3 Astra 主打代码生成万物；Google 上线支持 SVG 拆层的 Nano Banana 3；Anthropic 预警 Model 7 能力跃升；宇树开源机器人技能库 RobotSkills | [B站](https://www.bilibili.com/video/BV1K4C1zeEZu/) |
 | 190 | 2026-12-06 | [盘点一周AI大事(12月6日)｜年度最强大模型](episodes/2026-12-06_BV1SBCgzuEJD/README.md) | MiniMax 开源 3 万亿参数 M4 与 MFlashKV；三大 AI 实验室联合预警后量子密码危机；AI 形式化突破多项世界级数学猜想；Qwen4-35B-A3B 与 CellGemma 4B 等高效开源模型涌现 | [B站](https://www.bilibili.com/video/BV1SBCgzuEJD/) |
